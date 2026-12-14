@@ -1,0 +1,1452 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!--
+    Microsoft ResX Schema
+
+    Version 2.0
+
+    The primary goals of this format is to allow a simple XML format
+    that is mostly human readable. The generation and parsing of the
+    various data types are done through the TypeConverter classes
+    associated with the data types.
+
+    Example:
+
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+
+    There are any number of "resheader" rows that contain simple
+    name/value pairs.
+
+    Each data row contains a name, and value. The row also contains a
+    type or mimetype. Type corresponds to a .NET class that support
+    text/value conversion through the TypeConverter architecture.
+    Classes that don't support this are serialized and stored with the
+    mimetype set.
+
+    The mimetype is used for serialized objects, and tells the
+    ResXResourceReader how to depersist the object. This is currently not
+    extensible. For a given mimetype the value must be set accordingly:
+
+    Note - application/x-microsoft.net.object.binary.base64 is the format
+    that the ResXResourceWriter will generate, however the reader can
+    read any of the formats listed below.
+
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Button_LookUp" xml:space="preserve">
+    <value>查询</value>
+  </data>
+  <data name="Button_Ping" xml:space="preserve">
+    <value>Ping</value>
+  </data>
+  <data name="Button_Stop" xml:space="preserve">
+    <value>停止</value>
+  </data>
+  <data name="Button_Trace" xml:space="preserve">
+    <value>跟踪</value>
+  </data>
+  <data name="DialogButton_Cancel" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="DialogButton_Edit" xml:space="preserve">
+    <value>编辑</value>
+  </data>
+  <data name="DialogButton_New" xml:space="preserve">
+    <value>新建</value>
+  </data>
+  <data name="DialogButton_OK" xml:space="preserve">
+    <value>确定</value>
+  </data>
+  <data name="DialogButton_Overwrite" xml:space="preserve">
+    <value>覆盖</value>
+  </data>
+  <data name="DialogButton_Remove" xml:space="preserve">
+    <value>移除</value>
+  </data>
+  <data name="DialogButton_Save" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="DialogTitle_ConfirmDelete" xml:space="preserve">
+    <value>确认删除</value>
+  </data>
+  <data name="DialogTitle_Error" xml:space="preserve">
+    <value>错误</value>
+  </data>
+  <data name="DialogTitle_Warning" xml:space="preserve">
+    <value>警告</value>
+  </data>
+  <data name="Email_Down" xml:space="preserve">
+    <value>离线</value>
+  </data>
+  <data name="Email_Error" xml:space="preserve">
+    <value>错误</value>
+  </data>
+  <data name="Email_Host" xml:space="preserve">
+    <value>主机</value>
+  </data>
+  <data name="Email_Up" xml:space="preserve">
+    <value>在线</value>
+  </data>
+  <data name="Email_Verb" xml:space="preserve">
+    <value>状态为</value>
+  </data>
+  <data name="Error_AddAlias" xml:space="preserve">
+    <value>添加别名失败。</value>
+  </data>
+  <data name="Error_CreateConfig" xml:space="preserve">
+    <value>创建 vmPing 配置文件失败。</value>
+  </data>
+  <data name="Error_CreateDirectory" xml:space="preserve">
+    <value>创建 vmPing 配置目录失败。</value>
+  </data>
+  <data name="Error_DeleteAlias" xml:space="preserve">
+    <value>删除别名失败。</value>
+  </data>
+  <data name="Error_FailedToLaunch" xml:space="preserve">
+    <value>启动新 vmPing 实例失败。</value>
+  </data>
+  <data name="Error_LoadAlias" xml:space="preserve">
+    <value>加载别名失败。</value>
+  </data>
+  <data name="Error_LoadConfig" xml:space="preserve">
+    <value>加载配置文件失败。</value>
+  </data>
+  <data name="Error_ReadConfig" xml:space="preserve">
+    <value>读取配置文件失败。</value>
+  </data>
+  <data name="Error_UpgradeConfig" xml:space="preserve">
+    <value>升级配置文件失败。</value>
+  </data>
+  <data name="Error_WindowTitle" xml:space="preserve">
+    <value>vmPing - 错误</value>
+  </data>
+  <data name="Error_WriteConfig" xml:space="preserve">
+    <value>写入配置文件失败。</value>
+  </data>
+  <data name="ManageAliases_Alias" xml:space="preserve">
+    <value>别名</value>
+  </data>
+  <data name="ManageAliases_Header" xml:space="preserve">
+    <value>管理别名</value>
+  </data>
+  <data name="ManageAliases_Host" xml:space="preserve">
+    <value>主机</value>
+  </data>
+  <data name="ManageAliases_Warn_DeleteA" xml:space="preserve">
+    <value>确定要移除</value>
+  </data>
+  <data name="ManageAliases_Warn_DeleteB" xml:space="preserve">
+    <value>这个别名吗？</value>
+  </data>
+  <data name="ManageAliases_WindowTitle" xml:space="preserve">
+    <value>别名</value>
+  </data>
+  <data name="ManageFavorites_Header" xml:space="preserve">
+    <value>管理收藏夹</value>
+  </data>
+  <data name="ManageFavorites_Warn_DeleteA" xml:space="preserve">
+    <value>确定要移除</value>
+  </data>
+  <data name="ManageFavorites_Warn_DeleteB" xml:space="preserve">
+    <value>这项收藏吗？</value>
+  </data>
+  <data name="ManageFavorites_WindowTitle" xml:space="preserve">
+    <value>收藏夹</value>
+  </data>
+  <data name="Menu_Aliases" xml:space="preserve">
+    <value>别名</value>
+  </data>
+  <data name="Menu_FavoriteSets" xml:space="preserve">
+    <value>收藏夹</value>
+  </data>
+  <data name="Menu_FloodHost" xml:space="preserve">
+    <value>洪泛测试</value>
+  </data>
+  <data name="Menu_Help" xml:space="preserve">
+    <value>帮助</value>
+  </data>
+  <data name="Menu_ManageAliases" xml:space="preserve">
+    <value>管理别名</value>
+  </data>
+  <data name="Menu_ManageFavorites" xml:space="preserve">
+    <value>管理收藏夹</value>
+  </data>
+  <data name="Menu_Options" xml:space="preserve">
+    <value>设置</value>
+  </data>
+  <data name="Menu_PopupAlerts" xml:space="preserve">
+    <value>弹窗提醒</value>
+  </data>
+  <data name="Menu_SaveToFavorites" xml:space="preserve">
+    <value>添加到收藏夹</value>
+  </data>
+  <data name="Menu_StatusHistory" xml:space="preserve">
+    <value>历史记录</value>
+  </data>
+  <data name="Menu_Traceroute" xml:space="preserve">
+    <value>路由跟踪</value>
+  </data>
+  <data name="Milliseconds_Symbol" xml:space="preserve">
+    <value>毫秒</value>
+  </data>
+  <data name="NewAlias_Alias" xml:space="preserve">
+    <value>别名</value>
+  </data>
+  <data name="NewAlias_Error_InvalidAlias" xml:space="preserve">
+    <value>请输入有效的别名。</value>
+  </data>
+  <data name="NewAlias_Error_InvalidHost" xml:space="preserve">
+    <value>请输入有效的主机名。</value>
+  </data>
+  <data name="NewAlias_Header" xml:space="preserve">
+    <value>新建别名</value>
+  </data>
+  <data name="NewAlias_Host" xml:space="preserve">
+    <value>主机</value>
+  </data>
+  <data name="NewFavorite_Error_InvalidName" xml:space="preserve">
+    <value>请输入有效的收藏名称。</value>
+  </data>
+  <data name="NewFavorite_Header" xml:space="preserve">
+    <value>将此布局保存到收藏夹</value>
+  </data>
+  <data name="NewFavorite_SelectedHostsHeader" xml:space="preserve">
+    <value>已选主机</value>
+  </data>
+  <data name="NewFavorite_Title" xml:space="preserve">
+    <value>名称</value>
+  </data>
+  <data name="NewFavorite_Warn_AlreadyExists" xml:space="preserve">
+    <value>已存在，是否覆盖？</value>
+  </data>
+  <data name="Notification_Always" xml:space="preserve">
+    <value>始终</value>
+  </data>
+  <data name="Notification_Never" xml:space="preserve">
+    <value>从不</value>
+  </data>
+  <data name="Notification_WhenMinimized" xml:space="preserve">
+    <value>最小化时</value>
+  </data>
+  <data name="Probe_DnsFailed" xml:space="preserve">
+    <value>失败</value>
+  </data>
+  <data name="Probe_DnsResolved" xml:space="preserve">
+    <value>已解析</value>
+  </data>
+  <data name="Probe_DnsRunning" xml:space="preserve">
+    <value>正在解析…</value>
+  </data>
+  <data name="Probe_DnsStopped" xml:space="preserve">
+    <value>已停止</value>
+  </data>
+  <data name="Probe_Error" xml:space="preserve">
+    <value>错误：</value>
+  </data>
+  <data name="Probe_HostUnreachable" xml:space="preserve">
+    <value>回复  [主机不可达]</value>
+  </data>
+  <data name="Probe_InvalidPort" xml:space="preserve">
+    <value>端口号无效。</value>
+  </data>
+  <data name="Probe_NetUnreachable" xml:space="preserve">
+    <value>回复  [网络不可达]</value>
+  </data>
+  <data name="Probe_Port" xml:space="preserve">
+    <value>端口</value>
+  </data>
+  <data name="Probe_PortClosed" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="Probe_PortOpen" xml:space="preserve">
+    <value>开放</value>
+  </data>
+  <data name="Probe_Reply" xml:space="preserve">
+    <value>收到回复，来自</value>
+  </data>
+  <data name="Probe_StartDnsLookup" xml:space="preserve">
+    <value>正在解析 {0}：</value>
+  </data>
+  <data name="Probe_StartPing" xml:space="preserve">
+    <value>正在 Ping {0}：</value>
+  </data>
+  <data name="Probe_StartTcpPing" xml:space="preserve">
+    <value>正在 Ping {0} 的端口 {1}：</value>
+  </data>
+  <data name="Probe_StartTraceroute" xml:space="preserve">
+    <value>正在跟踪到 {0} 的路由：</value>
+  </data>
+  <data name="Probe_Stat_Lost" xml:space="preserve">
+    <value>丢失：</value>
+  </data>
+  <data name="Probe_Stat_Received" xml:space="preserve">
+    <value>已接收：</value>
+  </data>
+  <data name="Probe_Stat_Sent" xml:space="preserve">
+    <value>已发送：</value>
+  </data>
+  <data name="Probe_Timeout" xml:space="preserve">
+    <value>请求超时。</value>
+  </data>
+  <data name="Probe_TraceComplete" xml:space="preserve">
+    <value>跳数：{0}   完成</value>
+  </data>
+  <data name="Probe_TraceFailed" xml:space="preserve">
+    <value>跳数：{0}   失败</value>
+  </data>
+  <data name="Probe_TraceNotReached" xml:space="preserve">
+    <value>跳数：{0}   未到达主机</value>
+  </data>
+  <data name="Probe_TraceRunning" xml:space="preserve">
+    <value>跳数：{0}   跟踪中…</value>
+  </data>
+  <data name="Probe_TraceStopped" xml:space="preserve">
+    <value>跳数：{0}   已停止</value>
+  </data>
+  <data name="Probe_UnableToResolve" xml:space="preserve">
+    <value>无法解析主机名</value>
+  </data>
+  <data name="Probe_Unreachable" xml:space="preserve">
+    <value>回复  [不可达]</value>
+  </data>
+  <data name="ProbeType_Dns" xml:space="preserve">
+    <value>DNS 查询</value>
+  </data>
+  <data name="ProbeType_DnsHint" xml:space="preserve">
+    <value>输入要查询的主机名</value>
+  </data>
+  <data name="ProbeType_DnsKey" xml:space="preserve">
+    <value>D</value>
+  </data>
+  <data name="ProbeType_DnsLabel" xml:space="preserve">
+    <value>DNS</value>
+  </data>
+  <data name="ProbeType_Ping" xml:space="preserve">
+    <value>Ping</value>
+  </data>
+  <data name="ProbeType_PingHint" xml:space="preserve">
+    <value>输入主机名，或输入 / 查看选项</value>
+  </data>
+  <data name="ProbeType_PingKey" xml:space="preserve">
+    <value>P</value>
+  </data>
+  <data name="ProbeType_Traceroute" xml:space="preserve">
+    <value>路由跟踪</value>
+  </data>
+  <data name="ProbeType_TracerouteHint" xml:space="preserve">
+    <value>输入要跟踪的主机名</value>
+  </data>
+  <data name="ProbeType_TracerouteKey" xml:space="preserve">
+    <value>T</value>
+  </data>
+  <data name="ProbeType_TracerouteLabel" xml:space="preserve">
+    <value>跟踪</value>
+  </data>
+  <data name="StatusChange_Down" xml:space="preserve">
+    <value>离线</value>
+  </data>
+  <data name="StatusChange_Error" xml:space="preserve">
+    <value>[错误]</value>
+  </data>
+  <data name="StatusChange_LatencyHigh" xml:space="preserve">
+    <value>高延迟</value>
+  </data>
+  <data name="StatusChange_LatencyNormal" xml:space="preserve">
+    <value>延迟正常</value>
+  </data>
+  <data name="StatusChange_Start" xml:space="preserve">
+    <value>已启动</value>
+  </data>
+  <data name="StatusChange_Stop" xml:space="preserve">
+    <value>已停止</value>
+  </data>
+  <data name="StatusChange_Up" xml:space="preserve">
+    <value>在线</value>
+  </data>
+  <data name="StatusHistory_NoChanges" xml:space="preserve">
+    <value>暂无状态记录</value>
+  </data>
+  <data name="StatusHistory_NoChangesDescription" xml:space="preserve">
+    <value>主机上线或离线时，状态变化将显示在这里</value>
+  </data>
+  <data name="StatusHistory_WindowTitle" xml:space="preserve">
+    <value>状态历史</value>
+  </data>
+  <data name="Toolbar_Add" xml:space="preserve">
+    <value>添加主机(_A)</value>
+  </data>
+  <data name="Toolbar_Columns" xml:space="preserve">
+    <value>列数(_C)</value>
+  </data>
+  <data name="Toolbar_StartAll" xml:space="preserve">
+    <value>全部启动(_S) (F5)</value>
+  </data>
+  <data name="Toolbar_StopAll" xml:space="preserve">
+    <value>全部停止(_S) (F5)</value>
+  </data>
+  <data name="Tooltip_Close" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="Tooltip_EditAlias" xml:space="preserve">
+    <value>编辑别名</value>
+  </data>
+  <data name="Tooltip_IsolatedView" xml:space="preserve">
+    <value>在独立窗口中打开</value>
+  </data>
+  <data name="Ui_NewAlias" xml:space="preserve">
+    <value>新建别名</value>
+  </data>
+  <data name="Ui_Remove" xml:space="preserve">
+    <value>移除(_R)</value>
+  </data>
+  <data name="Ui_Save" xml:space="preserve">
+    <value>保存(_S)</value>
+  </data>
+  <data name="Ui_ThisIsWarningText" xml:space="preserve">
+    <value>警告信息</value>
+  </data>
+  <data name="Ui_PacketsSent" xml:space="preserve">
+    <value>已发送：</value>
+  </data>
+  <data name="Ui_PacketsReceived" xml:space="preserve">
+    <value>已接收：</value>
+  </data>
+  <data name="Ui_PacketsLost" xml:space="preserve">
+    <value>已丢失：</value>
+  </data>
+  <data name="Ui_FloodInProgress" xml:space="preserve">
+    <value>洪泛测试中…</value>
+  </data>
+  <data name="Flood_Description" xml:space="preserve">
+    <value>此工具会向目标主机连续发送 ICMP 数据包。</value>
+  </data>
+  <data name="Flood_Traffic" xml:space="preserve">
+    <value>产生的网络流量通常不超过每秒 32 KB。</value>
+  </data>
+  <data name="Ui_VmPingHelp" xml:space="preserve">
+    <value>vmPing 帮助</value>
+  </data>
+  <data name="Ui_Intro" xml:space="preserve">
+    <value>简介</value>
+  </data>
+  <data name="Ui_BasicUsage" xml:space="preserve">
+    <value>基本用法</value>
+  </data>
+  <data name="Ui_ExtraFeatures" xml:space="preserve">
+    <value>更多功能</value>
+  </data>
+  <data name="Ui_CommandLineUsage" xml:space="preserve">
+    <value>命令行用法</value>
+  </data>
+  <data name="Help_Intro" xml:space="preserve">
+    <value>vmPing 可帮助您快速监控多台主机的在线状态。</value>
+  </data>
+  <data name="Help_Resize" xml:space="preserve">
+    <value>您可以随时增减监控面板，面板大小随窗口自动调整。</value>
+  </data>
+  <data name="Help_ColorCoding" xml:space="preserve">
+    <value>不同颜色代表不同的主机状态。</value>
+  </data>
+  <data name="Ui_ApplicationOverview" xml:space="preserve">
+    <value>应用概览</value>
+  </data>
+  <data name="Ui_MonitorAHost" xml:space="preserve">
+    <value>监控主机</value>
+  </data>
+  <data name="Help_StartPing" xml:space="preserve">
+    <value>在输入框中输入主机名或 IP 地址，按回车键或点击 Ping。</value>
+  </data>
+  <data name="Help_StopPing" xml:space="preserve">
+    <value>vmPing 将持续 Ping 该主机，直到您点击“停止”。</value>
+  </data>
+  <data name="Help_Output" xml:space="preserve">
+    <value>回复显示在输入框上方的输出区域。</value>
+  </data>
+  <data name="Help_StatusColors" xml:space="preserve">
+    <value>主机有回复时输出区域为绿色，无回复时为红色。</value>
+  </data>
+  <data name="Help_ErrorColor" xml:space="preserve">
+    <value>发生错误时显示橙色。</value>
+  </data>
+  <data name="Ui_AddAHostMonitor" xml:space="preserve">
+    <value>添加监控面板</value>
+  </data>
+  <data name="Ui_RemoveAHostMonitor" xml:space="preserve">
+    <value>移除监控面板</value>
+  </data>
+  <data name="Help_HoverClose" xml:space="preserve">
+    <value>将鼠标移到面板上，右上角会出现 X 图标。</value>
+  </data>
+  <data name="Ui_ClickTheXIconToRemoveThatInstance" xml:space="preserve">
+    <value>点击 X 即可移除该面板。</value>
+  </data>
+  <data name="Ui_Columns" xml:space="preserve">
+    <value>列数</value>
+  </data>
+  <data name="Help_ColumnSlider" xml:space="preserve">
+    <value>点击菜单栏的“列数”，拖动滑块选择所需列数。</value>
+  </data>
+  <data name="Help_ColumnCount" xml:space="preserve">
+    <value>列数决定每行显示的监控面板数量。</value>
+  </data>
+  <data name="Ui_AdditionalRowsWillBeCreatedAsNeeded" xml:space="preserve">
+    <value>程序会按需自动添加新行。</value>
+  </data>
+  <data name="Ui_PortMonitor" xml:space="preserve">
+    <value>端口监控</value>
+  </data>
+  <data name="Help_PortSyntax" xml:space="preserve">
+    <value>要监控 TCP 端口，请在主机名或 IP 地址后输入英文冒号和端口号。</value>
+  </data>
+  <data name="Help_PortOutput" xml:space="preserve">
+    <value>vmPing 会持续尝试连接此端口并显示连接结果。</value>
+  </data>
+  <data name="Ui_Example" xml:space="preserve">
+    <value>例如输入</value>
+  </data>
+  <data name="Ui_LabelsCommentsAndNotes" xml:space="preserve">
+    <value>标签、注释和备注</value>
+  </data>
+  <data name="Help_Labels" xml:space="preserve">
+    <value>您可以在主机列表中添加标签、注释或备注。此功能适用于监控面板、收藏夹、</value>
+  </data>
+  <data name="Help_LabelSources" xml:space="preserve">
+    <value>批量输入窗口、主机文件和命令行。</value>
+  </data>
+  <data name="Help_Trace" xml:space="preserve">
+    <value>路由跟踪可测量网络延迟并显示到达目标主机的路径。</value>
+  </data>
+  <data name="Help_TraceShortcut" xml:space="preserve">
+    <value>通过右上角的下拉菜单或按 Ctrl-T 打开。</value>
+  </data>
+  <data name="Help_Flood" xml:space="preserve">
+    <value>洪泛测试会生成大量 ICMP 数据包。</value>
+  </data>
+  <data name="Help_FloodRate" xml:space="preserve">
+    <value>为限制流量，程序会等到收到回复后再发送下一个数据包。</value>
+  </data>
+  <data name="Help_FloodShortcut" xml:space="preserve">
+    <value>通过右上角的下拉菜单或按 Ctrl-F 打开。</value>
+  </data>
+  <data name="Ui_PingInterval" xml:space="preserve">
+    <value>Ping 间隔</value>
+  </data>
+  <data name="Help_Interval" xml:space="preserve">
+    <value>相邻两次发送数据包的时间间隔，可按秒、分钟或小时指定。</value>
+  </data>
+  <data name="Ui_PingTimeout" xml:space="preserve">
+    <value>Ping 超时</value>
+  </data>
+  <data name="Ui_TheMaximumTimeToWaitForAResponseInSeconds" xml:space="preserve">
+    <value>等待回复的最长时间，单位为秒。</value>
+  </data>
+  <data name="Ui_SendEmailWhenHostGoesDownOrUp" xml:space="preserve">
+    <value>主机上下线时发送邮件</value>
+  </data>
+  <data name="Help_MailAlerts" xml:space="preserve">
+    <value>主机从离线变为在线或从在线变为离线时发送邮件。</value>
+  </data>
+  <data name="Help_MailSettings" xml:space="preserve">
+    <value>需指定邮件服务器、收件人地址和发件人地址。</value>
+  </data>
+  <data name="Ui_KeepWindowAlwaysOnTop" xml:space="preserve">
+    <value>窗口置顶</value>
+  </data>
+  <data name="Help_Topmost" xml:space="preserve">
+    <value>使 vmPing 始终显示在其他窗口上方。</value>
+  </data>
+  <data name="Ui_Logging" xml:space="preserve">
+    <value>日志</value>
+  </data>
+  <data name="Ui_ChooseALogFolderThenTurnOnEitherLog" xml:space="preserve">
+    <value>选择日志文件夹，然后启用所需的日志。</value>
+  </data>
+  <data name="Help_OutputFile" xml:space="preserve">
+    <value>每台主机的 Ping 输出单独保存为“主机名.txt”。</value>
+  </data>
+  <data name="Ui_StatusChangesAreWrittenToVmPingStatusTxt" xml:space="preserve">
+    <value>状态变化写入 vmPing-status.txt。</value>
+  </data>
+  <data name="Help_LogAppend" xml:space="preserve">
+    <value>若文件已存在，新记录会追加到文件末尾。</value>
+  </data>
+  <data name="Ui_UsageVmPingIIntervalWTimeoutTargetHost" xml:space="preserve">
+    <value>用法：vmPing [-i 间隔] [-w 超时] [&lt;目标主机&gt;...]</value>
+  </data>
+  <data name="Ui_Click" xml:space="preserve">
+    <value>点击菜单栏的</value>
+  </data>
+  <data name="Ui_AddHost" xml:space="preserve">
+    <value>添加主机</value>
+  </data>
+  <data name="Ui_FromTheMenuBarOrUseTheKeyboardShortcut" xml:space="preserve">
+    <value>或使用快捷键</value>
+  </data>
+  <data name="Ui_WillMonitorPort80OnSERVER01" xml:space="preserve">
+    <value> 即可监控 SERVER01 的 80 端口。</value>
+  </data>
+  <data name="Help_LabelExample" xml:space="preserve">
+    <value> - Ping 10.0.0.1 并以“Core switch”代替地址显示。</value>
+  </data>
+  <data name="Ui_ACommentShownAsALabelTileAndNeverPinged" xml:space="preserve">
+    <value> - 注释仅显示为标签，不执行 Ping。</value>
+  </data>
+  <data name="Ui_ANoteIgnoredCompletelyInListsOfHosts" xml:space="preserve">
+    <value> - 主机列表中的备注会被忽略。</value>
+  </data>
+  <data name="Ui_Sent" xml:space="preserve">
+    <value>已发送：</value>
+  </data>
+  <data name="Ui_Received" xml:space="preserve">
+    <value>已接收：</value>
+  </data>
+  <data name="Ui_Lost" xml:space="preserve">
+    <value>丢失：</value>
+  </data>
+  <data name="Ui_MultiInput" xml:space="preserve">
+    <value>批量输入</value>
+  </data>
+  <data name="Ui_New" xml:space="preserve">
+    <value>新建(_N)</value>
+  </data>
+  <data name="Ui_Edit" xml:space="preserve">
+    <value>编辑(_E)</value>
+  </data>
+  <data name="Ui_RenameGroup" xml:space="preserve">
+    <value>重命名分组…</value>
+  </data>
+  <data name="Ui_RemoveGroup" xml:space="preserve">
+    <value>移除分组</value>
+  </data>
+  <data name="Ui_NoFavoritesYet" xml:space="preserve">
+    <value>暂无收藏。</value>
+  </data>
+  <data name="Ui_DuplicateWithShortcut" xml:space="preserve">
+    <value>复制(_U)</value>
+  </data>
+  <data name="Ui_Delete" xml:space="preserve">
+    <value>删除(_D)</value>
+  </data>
+  <data name="Ui_Group" xml:space="preserve">
+    <value>分组</value>
+  </data>
+  <data name="Ui_Optional" xml:space="preserve">
+    <value>（可选）</value>
+  </data>
+  <data name="Ui_Hosts" xml:space="preserve">
+    <value>主机</value>
+  </data>
+  <data name="Ui_UnsavedChanges" xml:space="preserve">
+    <value>更改尚未保存</value>
+  </data>
+  <data name="Ui_Revert" xml:space="preserve">
+    <value>还原(_R)</value>
+  </data>
+  <data name="Favorites_Choose" xml:space="preserve">
+    <value>选择一项收藏进行编辑，或点击“新建”创建收藏。</value>
+  </data>
+  <data name="Ui_Open" xml:space="preserve">
+    <value>打开(_O)</value>
+  </data>
+  <data name="Ui_Close" xml:space="preserve">
+    <value>关闭(_C)</value>
+  </data>
+  <data name="Favorites_HostFormat" xml:space="preserve">
+    <value>每行输入一台主机，或用英文逗号分隔。</value>
+  </data>
+  <data name="Favorites_LabelFormat" xml:space="preserve">
+    <value>在主机后加 # 和名称即可添加标签，例如 10.0.0.1 # 路由器。以 # 开头的行为注释。</value>
+  </data>
+  <data name="Ui_HaveATextFileOfHostsDragAndDropItHere" xml:space="preserve">
+    <value>可将主机列表文本文件拖放到此处。</value>
+  </data>
+  <data name="Ui_ManageThemes" xml:space="preserve">
+    <value>管理主题</value>
+  </data>
+  <data name="Ui_Duplicate" xml:space="preserve">
+    <value>复制</value>
+  </data>
+  <data name="Theme_Delete" xml:space="preserve">
+    <value>删除</value>
+  </data>
+  <data name="Ui_Import" xml:space="preserve">
+    <value>导入…</value>
+  </data>
+  <data name="Ui_Export" xml:space="preserve">
+    <value>导出…</value>
+  </data>
+  <data name="Theme_BuiltInHint" xml:space="preserve">
+    <value>内置主题无法修改。复制后即可自定义。</value>
+  </data>
+  <data name="Ui_Background" xml:space="preserve">
+    <value>背景</value>
+  </data>
+  <data name="Ui_Text" xml:space="preserve">
+    <value>文字</value>
+  </data>
+  <data name="Ui_Statistics" xml:space="preserve">
+    <value>统计</value>
+  </data>
+  <data name="Ui_Inactive" xml:space="preserve">
+    <value>未运行</value>
+  </data>
+  <data name="Ui_Up" xml:space="preserve">
+    <value>在线</value>
+  </data>
+  <data name="Ui_Down" xml:space="preserve">
+    <value>离线</value>
+  </data>
+  <data name="Ui_Tool" xml:space="preserve">
+    <value>工具</value>
+  </data>
+  <data name="Ui_PickAColor" xml:space="preserve">
+    <value>选择颜色</value>
+  </data>
+  <data name="Ui_InputAddresses" xml:space="preserve">
+    <value>输入地址</value>
+  </data>
+  <data name="Ui_EnterAddressesToPing" xml:space="preserve">
+    <value>输入要 Ping 的地址</value>
+  </data>
+  <data name="MultiInput_Hint" xml:space="preserve">
+    <value>每行输入一个地址，或用英文逗号分隔。在地址后加 # 和名称即可添加标签。</value>
+  </data>
+  <data name="Ui_PressCtrlEnterToStartPinging" xml:space="preserve">
+    <value>按 Ctrl+Enter 开始 Ping。</value>
+  </data>
+  <data name="Ui_NewConfiguration" xml:space="preserve">
+    <value>新建配置</value>
+  </data>
+  <data name="Config_CreateMessage" xml:space="preserve">
+    <value>需要新建配置文件才能保存设置。</value>
+  </data>
+  <data name="Ui_TheFileWillBeStoredHere" xml:space="preserve">
+    <value>文件保存位置：</value>
+  </data>
+  <data name="Ui_PortableMode" xml:space="preserve">
+    <value>便携模式</value>
+  </data>
+  <data name="Config_PortableHint" xml:space="preserve">
+    <value>选择“便携模式”可将配置文件保存在 vmPing.exe 所在目录。</value>
+  </data>
+  <data name="Ui_Monitoring" xml:space="preserve">
+    <value>监控</value>
+  </data>
+  <data name="Ui_Language" xml:space="preserve">
+    <value>语言</value>
+  </data>
+  <data name="Ui_RestartVmPingToApply" xml:space="preserve">
+    <value>重启 vmPing 后生效。</value>
+  </data>
+  <data name="Options_Interval" xml:space="preserve">
+    <value>Ping 间隔：</value>
+  </data>
+  <data name="Ui_Seconds" xml:space="preserve">
+    <value>秒</value>
+  </data>
+  <data name="Ui_Minutes" xml:space="preserve">
+    <value>分钟</value>
+  </data>
+  <data name="Ui_Hours" xml:space="preserve">
+    <value>小时</value>
+  </data>
+  <data name="Options_Timeout" xml:space="preserve">
+    <value>Ping 超时：</value>
+  </data>
+  <data name="Ui_DownDetection" xml:space="preserve">
+    <value>离线检测</value>
+  </data>
+  <data name="Ui_MarkAHostDownAfter" xml:space="preserve">
+    <value>连续未收到回复</value>
+  </data>
+  <data name="Ui_MissedReplies" xml:space="preserve">
+    <value>次后标记为离线</value>
+  </data>
+  <data name="Ui_HighLatencyDetection" xml:space="preserve">
+    <value>高延迟检测</value>
+  </data>
+  <data name="Ui_Off" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="Ui_Dynamic" xml:space="preserve">
+    <value>动态</value>
+  </data>
+  <data name="Ui_Fixed" xml:space="preserve">
+    <value>固定</value>
+  </data>
+  <data name="Ui_MarkAHostSlowAfter" xml:space="preserve">
+    <value>连续收到慢速回复</value>
+  </data>
+  <data name="Ui_SlowReplies" xml:space="preserve">
+    <value>次后标记为高延迟</value>
+  </data>
+  <data name="Ui_Advanced" xml:space="preserve">
+    <value>高级</value>
+  </data>
+  <data name="Ui_AdvancedPingOptions" xml:space="preserve">
+    <value>高级 Ping 设置</value>
+  </data>
+  <data name="Ui_TimeToLive" xml:space="preserve">
+    <value>生存时间：</value>
+  </data>
+  <data name="Ui_Hops" xml:space="preserve">
+    <value>跳</value>
+  </data>
+  <data name="Ui_DataSize" xml:space="preserve">
+    <value>数据大小</value>
+  </data>
+  <data name="Ui_Bytes" xml:space="preserve">
+    <value>字节</value>
+  </data>
+  <data name="Ui_CustomData" xml:space="preserve">
+    <value>自定义数据</value>
+  </data>
+  <data name="Ui_TotalPacketSize" xml:space="preserve">
+    <value>数据包总大小：</value>
+  </data>
+  <data name="Ui_DonTFragment" xml:space="preserve">
+    <value>禁止分片</value>
+  </data>
+  <data name="Ui_Popups" xml:space="preserve">
+    <value>弹窗</value>
+  </data>
+  <data name="Ui_ShowPopupAlerts" xml:space="preserve">
+    <value>显示弹窗提醒：</value>
+  </data>
+  <data name="Ui_OnlyWhileVmPingIsMinimized" xml:space="preserve">
+    <value>仅在 vmPing 最小化时</value>
+  </data>
+  <data name="Ui_ClosePopupsAfter" xml:space="preserve">
+    <value>自动关闭弹窗，等待</value>
+  </data>
+  <data name="Ui_Email" xml:space="preserve">
+    <value>邮件</value>
+  </data>
+  <data name="Ui_EmailAlerts" xml:space="preserve">
+    <value>邮件提醒</value>
+  </data>
+  <data name="Ui_EnableEmailAlerts" xml:space="preserve">
+    <value>启用邮件提醒</value>
+  </data>
+  <data name="Ui_ServerInformation" xml:space="preserve">
+    <value>服务器信息</value>
+  </data>
+  <data name="Ui_SMTPServer" xml:space="preserve">
+    <value>SMTP 服务器</value>
+  </data>
+  <data name="Ui_UseSTARTTLS" xml:space="preserve">
+    <value>使用 STARTTLS</value>
+  </data>
+  <data name="Ui_Username" xml:space="preserve">
+    <value>用户名</value>
+  </data>
+  <data name="Ui_Password" xml:space="preserve">
+    <value>密码</value>
+  </data>
+  <data name="Ui_EmailAddresses" xml:space="preserve">
+    <value>邮件地址</value>
+  </data>
+  <data name="Ui_FromAddress" xml:space="preserve">
+    <value>发件人地址</value>
+  </data>
+  <data name="Ui_RecipientAddress" xml:space="preserve">
+    <value>收件人地址</value>
+  </data>
+  <data name="Ui_SendTestEmail" xml:space="preserve">
+    <value>发送测试邮件</value>
+  </data>
+  <data name="Ui_Sounds" xml:space="preserve">
+    <value>声音</value>
+  </data>
+  <data name="Ui_SoundAlerts" xml:space="preserve">
+    <value>声音提醒</value>
+  </data>
+  <data name="Ui_PlayASoundWhenAHostGoesDown" xml:space="preserve">
+    <value>主机离线时播放声音</value>
+  </data>
+  <data name="Ui_ChooseAWavFile" xml:space="preserve">
+    <value>选择 .wav 文件</value>
+  </data>
+  <data name="Ui_Browse" xml:space="preserve">
+    <value>浏览…</value>
+  </data>
+  <data name="Ui_Play" xml:space="preserve">
+    <value>播放</value>
+  </data>
+  <data name="Ui_PlayASoundWhenAHostComesBackUp" xml:space="preserve">
+    <value>主机恢复在线时播放声音</value>
+  </data>
+  <data name="Ui_SavePingOutputOneFilePerHost" xml:space="preserve">
+    <value>保存 Ping 输出（每台主机一个文件）</value>
+  </data>
+  <data name="Ui_SaveStatusChangesVmPingStatusTxt" xml:space="preserve">
+    <value>保存状态变化（vmPing-status.txt）</value>
+  </data>
+  <data name="Ui_LogFolder" xml:space="preserve">
+    <value>日志文件夹</value>
+  </data>
+  <data name="Ui_OpenFolder" xml:space="preserve">
+    <value>打开文件夹</value>
+  </data>
+  <data name="Ui_Window" xml:space="preserve">
+    <value>窗口</value>
+  </data>
+  <data name="Ui_AlwaysOnTop" xml:space="preserve">
+    <value>窗口置顶</value>
+  </data>
+  <data name="Ui_SystemTray" xml:space="preserve">
+    <value>系统托盘</value>
+  </data>
+  <data name="Ui_MinimizeToTray" xml:space="preserve">
+    <value>最小化到托盘</value>
+  </data>
+  <data name="Ui_CloseToTray" xml:space="preserve">
+    <value>关闭到托盘</value>
+  </data>
+  <data name="Ui_AlwaysShowTrayIcon" xml:space="preserve">
+    <value>始终显示托盘图标</value>
+  </data>
+  <data name="Ui_Startup" xml:space="preserve">
+    <value>启动</value>
+  </data>
+  <data name="Ui_WhenVmPingOpens" xml:space="preserve">
+    <value>启动 vmPing 时：</value>
+  </data>
+  <data name="Ui_ShowEmptyProbes" xml:space="preserve">
+    <value>显示空白监控面板</value>
+  </data>
+  <data name="Ui_OpenTheMultiInputWindow" xml:space="preserve">
+    <value>打开批量输入窗口</value>
+  </data>
+  <data name="Ui_LoadAFavorite" xml:space="preserve">
+    <value>加载收藏</value>
+  </data>
+  <data name="Ui_Probes" xml:space="preserve">
+    <value>面板数：</value>
+  </data>
+  <data name="Options_Columns" xml:space="preserve">
+    <value>列数：</value>
+  </data>
+  <data name="Ui_SelectAFavorite" xml:space="preserve">
+    <value>选择收藏：</value>
+  </data>
+  <data name="Ui_StartMinimized" xml:space="preserve">
+    <value>最小化启动</value>
+  </data>
+  <data name="Ui_WindowSize" xml:space="preserve">
+    <value>窗口大小</value>
+  </data>
+  <data name="Ui_RememberTheLastSize" xml:space="preserve">
+    <value>记住上次大小</value>
+  </data>
+  <data name="Ui_FixedSize" xml:space="preserve">
+    <value>固定大小：</value>
+  </data>
+  <data name="Ui_Width" xml:space="preserve">
+    <value>宽度</value>
+  </data>
+  <data name="Ui_Height" xml:space="preserve">
+    <value>高度</value>
+  </data>
+  <data name="Ui_WindowPosition" xml:space="preserve">
+    <value>窗口位置</value>
+  </data>
+  <data name="Ui_LetWindowsChoose" xml:space="preserve">
+    <value>由 Windows 决定</value>
+  </data>
+  <data name="Ui_RememberTheLastPosition" xml:space="preserve">
+    <value>记住上次位置</value>
+  </data>
+  <data name="Ui_FixedPosition" xml:space="preserve">
+    <value>固定位置：</value>
+  </data>
+  <data name="Ui_Left" xml:space="preserve">
+    <value>左</value>
+  </data>
+  <data name="Ui_Top" xml:space="preserve">
+    <value>上</value>
+  </data>
+  <data name="Ui_Appearance" xml:space="preserve">
+    <value>外观</value>
+  </data>
+  <data name="Ui_Theme" xml:space="preserve">
+    <value>主题</value>
+  </data>
+  <data name="Options_ManageThemes" xml:space="preserve">
+    <value>管理主题…</value>
+  </data>
+  <data name="Options_Probes" xml:space="preserve">
+    <value>监控面板</value>
+  </data>
+  <data name="Ui_SpaceBetweenProbes" xml:space="preserve">
+    <value>面板之间留空</value>
+  </data>
+  <data name="Ui_KeepTheseSettingsNextTimeVmPingStarts" xml:space="preserve">
+    <value>下次启动 vmPing 时保留这些设置</value>
+  </data>
+  <data name="Ui_SlowWhen" xml:space="preserve">
+    <value>比最快回复慢</value>
+  </data>
+  <data name="Ui_SlowWhenAReplyTakes" xml:space="preserve">
+    <value>回复用时达到</value>
+  </data>
+  <data name="Ui_MsSlowerThanItsFastestReply" xml:space="preserve">
+    <value>毫秒以上视为慢速</value>
+  </data>
+  <data name="Ui_MsOrLonger" xml:space="preserve">
+    <value>毫秒即视为慢速</value>
+  </data>
+  <data name="Tooltip_TtlTitle" xml:space="preserve">
+    <value>生存时间</value>
+  </data>
+  <data name="Ui_SavePingOutput" xml:space="preserve">
+    <value>保存 Ping 输出</value>
+  </data>
+  <data name="Ui_SaveStatusChanges" xml:space="preserve">
+    <value>保存状态变化</value>
+  </data>
+  <data name="Tooltip_Latency" xml:space="preserve">
+    <value>主机仍在线但回复缓慢时发出提醒。</value>
+  </data>
+  <data name="Tooltip_Dynamic" xml:space="preserve">
+    <value>动态：回复时间超过最快回复时间与阈值之和时，视为慢速。</value>
+  </data>
+  <data name="Tooltip_Fixed" xml:space="preserve">
+    <value>固定：回复时间达到或超过阈值时，视为慢速。</value>
+  </data>
+  <data name="Tooltip_Ttl" xml:space="preserve">
+    <value>数据包被丢弃前最多可以经过的路由器数量。每经过一个路由器算一跳。</value>
+  </data>
+  <data name="Tooltip_Fragment" xml:space="preserve">
+    <value>要求路由器丢弃过大的数据包，不进行分片。</value>
+  </data>
+  <data name="Tooltip_Mtu" xml:space="preserve">
+    <value>提示：启用此选项并调整数据包大小，可找出网络支持的最大传输单元 (MTU)。</value>
+  </data>
+  <data name="Tooltip_Popup" xml:space="preserve">
+    <value>主机离线或恢复在线时，屏幕右下角会显示弹窗。</value>
+  </data>
+  <data name="Tooltip_PopupModes" xml:space="preserve">
+    <value>可选择始终显示、仅在 vmPing 最小化时显示或关闭提醒。</value>
+  </data>
+  <data name="Tooltip_Email" xml:space="preserve">
+    <value>每次主机离线或恢复在线时发送邮件。</value>
+  </data>
+  <data name="Tooltip_LogOutput" xml:space="preserve">
+    <value>将每台主机的 Ping 输出分别保存到日志文件夹中的文本文件（主机名.txt）。</value>
+  </data>
+  <data name="Tooltip_StatusChanges" xml:space="preserve">
+    <value>将每次离线和恢复在线的时间记录到日志文件夹中的 vmPing-status.txt。</value>
+  </data>
+  <data name="Tooltip_TabSeparated" xml:space="preserve">
+    <value>文件以制表符分隔，可用 Excel 打开或导入数据库。</value>
+  </data>
+  <data name="Ui_KeepVmPingVisibleAboveYourOtherWindows" xml:space="preserve">
+    <value>使 vmPing 窗口始终显示在其他窗口上方。</value>
+  </data>
+  <data name="Tooltip_Minimize" xml:space="preserve">
+    <value>最小化时将 vmPing 隐藏到系统托盘。点击托盘图标即可恢复窗口。</value>
+  </data>
+  <data name="Tooltip_TrayIcon" xml:space="preserve">
+    <value>找不到图标？请点击托盘的 ^ 箭头查看隐藏图标。也可在任务栏设置的系统托盘图标中启用 vmPing。具体步骤取决于 Windows 版本。</value>
+  </data>
+  <data name="Tooltip_CloseToTray" xml:space="preserve">
+    <value>关闭窗口后，vmPing 会继续在系统托盘中运行。右键点击托盘图标并选择“退出 vmPing”即可退出。</value>
+  </data>
+  <data name="Tooltip_AlwaysTray" xml:space="preserve">
+    <value>始终显示 vmPing 托盘图标。点击图标可将窗口移到前台。</value>
+  </data>
+  <data name="Ui_OpenVmPingMinimizedToTheTaskbar" xml:space="preserve">
+    <value>启动时将 vmPing 最小化到任务栏。</value>
+  </data>
+  <data name="Tooltip_StartInTray" xml:space="preserve">
+    <value>如果同时启用了“最小化到托盘”，启动时会隐藏到系统托盘。</value>
+  </data>
+  <data name="Tooltip_FirstInstance" xml:space="preserve">
+    <value>仅对首个实例有效。若 vmPing 已在运行，新窗口将正常打开。</value>
+  </data>
+  <data name="Tooltip_Spacing" xml:space="preserve">
+    <value>在面板之间添加少量间距并显示圆角。关闭时面板紧密排列，仅以细线分隔。</value>
+  </data>
+  <data name="Ui_OpenStatusHistoryWindow" xml:space="preserve">
+    <value>打开状态历史窗口</value>
+  </data>
+  <data name="Group_Rename" xml:space="preserve">
+    <value>重命名分组</value>
+  </data>
+  <data name="Ui_EnterANewNameForTheGroup" xml:space="preserve">
+    <value>输入新分组名称</value>
+  </data>
+  <data name="Ui_Timestamp" xml:space="preserve">
+    <value>时间</value>
+  </data>
+  <data name="Ui_Address" xml:space="preserve">
+    <value>地址</value>
+  </data>
+  <data name="Ui_Status" xml:space="preserve">
+    <value>状态</value>
+  </data>
+  <data name="Ui_Filter" xml:space="preserve">
+    <value>筛选</value>
+  </data>
+  <data name="Ui_Include" xml:space="preserve">
+    <value>包含</value>
+  </data>
+  <data name="Ui_Start" xml:space="preserve">
+    <value>启动</value>
+  </data>
+  <data name="Ui_Latency" xml:space="preserve">
+    <value>延迟</value>
+  </data>
+  <data name="History_Export" xml:space="preserve">
+    <value>导出</value>
+  </data>
+  <data name="Ui_TraceRouteToDestination" xml:space="preserve">
+    <value>跟踪到目标的路由</value>
+  </data>
+  <data name="Ui_EnterTargetAddress" xml:space="preserve">
+    <value>输入目标地址</value>
+  </data>
+  <data name="Ui_Hop" xml:space="preserve">
+    <value>跳数</value>
+  </data>
+  <data name="Ui_IPAddress" xml:space="preserve">
+    <value>IP 地址</value>
+  </data>
+  <data name="Ui_RTT" xml:space="preserve">
+    <value>往返时间</value>
+  </data>
+  <data name="Usage_Title" xml:space="preserve">
+    <value>命令行用法：</value>
+  </data>
+  <data name="Ui_VmPingOPTIONSHOSTNAMEFILE" xml:space="preserve">
+    <value>vmPing [选项] [主机名...] [文件...]</value>
+  </data>
+  <data name="Ui_Options" xml:space="preserve">
+    <value>选项：</value>
+  </data>
+  <data name="Ui_SpecifiesTheIntervalInSecondsBetweenPings" xml:space="preserve">
+    <value>指定 Ping 间隔（秒）。</value>
+  </data>
+  <data name="Ui_ValidRange1To864001SecondTo24Hours" xml:space="preserve">
+    <value>有效范围为 1 至 86400（1 秒至 24 小时）。</value>
+  </data>
+  <data name="Ui_SetTheTimeoutInSecondsForEachPingRequest" xml:space="preserve">
+    <value>设置每次 Ping 请求的超时时间（秒）。</value>
+  </data>
+  <data name="Ui_ValidRange1To60Seconds" xml:space="preserve">
+    <value>有效范围为 1 至 60 秒。</value>
+  </data>
+  <data name="Ui_StartTheApplicationInAMinimizedState" xml:space="preserve">
+    <value>最小化启动应用程序。</value>
+  </data>
+  <data name="Ui_Hostname" xml:space="preserve">
+    <value>&lt;主机名&gt;</value>
+  </data>
+  <data name="Ui_AHostnameOrIPAddressToPing" xml:space="preserve">
+    <value>要 Ping 的主机名或 IP 地址。</value>
+  </data>
+  <data name="Ui_YouCanProvideMultipleHostnames" xml:space="preserve">
+    <value>可提供多个主机名。</value>
+  </data>
+  <data name="Ui_File" xml:space="preserve">
+    <value>&lt;文件&gt;</value>
+  </data>
+  <data name="Usage_File" xml:space="preserve">
+    <value>包含主机名或 IP 地址的文本文件路径。路径含空格时请加引号。可提供多个文件。</value>
+  </data>
+  <data name="Ui_Examples" xml:space="preserve">
+    <value>示例：</value>
+  </data>
+  <data name="Ui_Sending" xml:space="preserve">
+    <value>正在发送…</value>
+  </data>
+  <data name="Ui_EmailTest" xml:space="preserve">
+    <value>邮件测试</value>
+  </data>
+  <data name="Ui_ATestEmailWasSent" xml:space="preserve">
+    <value>测试邮件已发送。</value>
+  </data>
+  <data name="Ui_SelectAFolderForTheLogFiles" xml:space="preserve">
+    <value>选择日志文件夹</value>
+  </data>
+  <data name="Ui_SelectAnAudioFile" xml:space="preserve">
+    <value>选择音频文件</value>
+  </data>
+  <data name="Ui_UnableToPlayAudioFile" xml:space="preserve">
+    <value>无法播放音频文件。</value>
+  </data>
+  <data name="Error_Interval" xml:space="preserve">
+    <value>请输入 1 秒至 24 小时之间的 Ping 间隔。</value>
+  </data>
+  <data name="Error_Timeout" xml:space="preserve">
+    <value>请输入 1 至 60 秒之间的 Ping 超时时间。</value>
+  </data>
+  <data name="Error_MissedReplies" xml:space="preserve">
+    <value>未回复次数应在 1 至 60 之间。</value>
+  </data>
+  <data name="Error_HighLatency" xml:space="preserve">
+    <value>高延迟阈值应在 1 至 60000 毫秒之间。</value>
+  </data>
+  <data name="Error_SlowReplies" xml:space="preserve">
+    <value>慢速回复次数应在 1 至 60 之间。</value>
+  </data>
+  <data name="Ui_PleaseEnterAWindowWidthBetween350And9999" xml:space="preserve">
+    <value>窗口宽度应在 350 至 9999 之间。</value>
+  </data>
+  <data name="Ui_PleaseEnterAWindowHeightBetween200And9999" xml:space="preserve">
+    <value>窗口高度应在 200 至 9999 之间。</value>
+  </data>
+  <data name="Error_WindowLeft" xml:space="preserve">
+    <value>窗口左边界坐标应在 -9999 至 9999 之间。</value>
+  </data>
+  <data name="Error_WindowTop" xml:space="preserve">
+    <value>窗口上边界坐标应在 -9999 至 9999 之间。</value>
+  </data>
+  <data name="Error_ProbeCount" xml:space="preserve">
+    <value>初始面板数应在 1 至 20 之间。</value>
+  </data>
+  <data name="Error_ColumnCount" xml:space="preserve">
+    <value>初始列数应在 1 至 10 之间。</value>
+  </data>
+  <data name="Error_ClosePopup" xml:space="preserve">
+    <value>弹窗关闭时间应在 1 至 99 秒之间。</value>
+  </data>
+  <data name="Error_Ttl" xml:space="preserve">
+    <value>生存时间 (TTL) 应在 1 至 255 之间。</value>
+  </data>
+  <data name="Ui_PleaseEnterAValidDataSizeBetween0And65500" xml:space="preserve">
+    <value>数据大小应在 0 至 65500 之间。</value>
+  </data>
+  <data name="Error_PacketData" xml:space="preserve">
+    <value>自定义数据只能包含制表符和换行符这两种控制字符。</value>
+  </data>
+  <data name="Ui_PleaseEnterAValidSMTPServerAddress" xml:space="preserve">
+    <value>请输入有效的 SMTP 服务器地址。</value>
+  </data>
+  <data name="Error_SmtpPort" xml:space="preserve">
+    <value>请输入有效的 SMTP 端口号。</value>
+  </data>
+  <data name="Error_Recipient" xml:space="preserve">
+    <value>请输入有效的收件人地址，用于接收 vmPing 邮件提醒。</value>
+  </data>
+  <data name="Error_Sender" xml:space="preserve">
+    <value>请输入有效的发件人地址，用于发送提醒。</value>
+  </data>
+  <data name="Ui_PleaseEnterAUsernameToGoWithThePassword" xml:space="preserve">
+    <value>请输入与密码对应的用户名。</value>
+  </data>
+  <data name="Error_MissingPath" xml:space="preserve">
+    <value>指定路径不存在，请输入有效路径。</value>
+  </data>
+  <data name="Error_MissingLogFolder" xml:space="preserve">
+    <value>日志文件夹不存在，请选择已有的文件夹。</value>
+  </data>
+  <data name="Ui_EditAnAlias" xml:space="preserve">
+    <value>编辑别名</value>
+  </data>
+  <data name="Ui_TracingRoute" xml:space="preserve">
+    <value>正在跟踪路由…</value>
+  </data>
+  <data name="Ui_TimedOut" xml:space="preserve">
+    <value>已超时</value>
+  </data>
+  <data name="Ui_ExitVmPing" xml:space="preserve">
+    <value>退出 vmPing</value>
+  </data>
+  <data name="Ui_PleaseDropOnlyOneFileAtATime" xml:space="preserve">
+    <value>每次只能拖放一个文件。</value>
+  </data>
+  <data name="Ui_PleaseEnterANameForTheGroup" xml:space="preserve">
+    <value>请输入分组名称。</value>
+  </data>
+  <data name="Error_FavoriteColumns" xml:space="preserve">
+    <value>请输入 1 至 10 之间的列数。</value>
+  </data>
+  <data name="Error_FavoriteHosts" xml:space="preserve">
+    <value>请为此收藏输入至少一台主机。</value>
+  </data>
+  <data name="Ui_YouHaveUnsavedChangesCloseWithoutSaving" xml:space="preserve">
+    <value>有尚未保存的更改。要放弃更改并关闭吗？</value>
+  </data>
+  <data name="Ui_ImportTheme" xml:space="preserve">
+    <value>导入主题</value>
+  </data>
+  <data name="Ui_ExportTheme" xml:space="preserve">
+    <value>导出主题</value>
+  </data>
+  <data name="Ui_ThisFileIsnTAVmPingTheme" xml:space="preserve">
+    <value>此文件不是 vmPing 主题。</value>
+  </data>
+  <data name="Ui_PleaseEnterANameForTheTheme" xml:space="preserve">
+    <value>请输入主题名称。</value>
+  </data>
+  <data name="Error_NoHosts" xml:space="preserve">
+    <value>没有可保存的主机。请先输入至少一台主机。</value>
+  </data>
+  <data name="Ui_BuiltIn" xml:space="preserve">
+    <value>内置</value>
+  </data>
+  <data name="Ui_Light" xml:space="preserve">
+    <value>浅色</value>
+  </data>
+  <data name="Ui_Dark" xml:space="preserve">
+    <value>深色</value>
+  </data>
+  <data name="Ui_UseWindowsSetting" xml:space="preserve">
+    <value>跟随 Windows 设置</value>
+  </data>
+  <data name="ConfirmRemoveGroup" xml:space="preserve">
+    <value>确定移除分组“{0}”吗？组内收藏将保留。</value>
+  </data>
+  <data name="DiscardChanges" xml:space="preserve">
+    <value>放弃更改</value>
+  </data>
+  <data name="Error_OpenFile" xml:space="preserve">
+    <value>无法打开文件：{0}</value>
+  </data>
+  <data name="Error_ImportTheme" xml:space="preserve">
+    <value>无法导入主题。{0}</value>
+  </data>
+  <data name="Error_ExportTheme" xml:space="preserve">
+    <value>无法导出主题。{0}</value>
+  </data>
+  <data name="Error_ThemeName" xml:space="preserve">
+    <value>“{0}”是内置主题的名称，请使用其他名称。</value>
+  </data>
+  <data name="Error_ThemeDuplicate" xml:space="preserve">
+    <value>主题“{0}”已存在，请使用其他名称。</value>
+  </data>
+  <data name="Error_Color" xml:space="preserve">
+    <value>请输入有效的 HTML 颜色代码。支持 #RGB、#RRGGBB 和 #AARRGGBB，例如 #3266CF。</value>
+  </data>
+  <data name="Error_LogFolder" xml:space="preserve">
+    <value>无法写入日志文件夹。{0}</value>
+  </data>
+  <data name="Error_Test" xml:space="preserve">
+    <value>测试失败：{0}</value>
+  </data>
+  <data name="Error_WriteFile" xml:space="preserve">
+    <value>无法写入“{0}”。{1}</value>
+  </data>
+  <data name="Error_LogDisabled" xml:space="preserve">
+    <value>写入日志失败，已关闭日志记录。错误：{0}</value>
+  </data>
+  <data name="Error_AudioDisabled" xml:space="preserve">
+    <value>音频播放失败，已关闭声音提醒。错误：{0}</value>
+  </data>
+  <data name="WavFilter" xml:space="preserve">
+    <value>WAV 文件 (*.wav)|*.wav|所有文件|*.*</value>
+  </data>
+  <data name="ThemeFilter" xml:space="preserve">
+    <value>vmPing 主题 (*.xml)|*.xml|所有文件|*.*</value>
+  </data>
+  <data name="Probe_Summary" xml:space="preserve">
+    <value>发送 {0}，接收 {1}，丢失 {2}（丢包率 {3}%）</value>
+  </data>
+  <data name="Probe_Times" xml:space="preserve">
+    <value>最短 {0}{3}，最长 {1}{3}，平均 {2:0.##}{3}</value>
+  </data>
+  <data name="Trace_Cancelled" xml:space="preserve">
+    <value>跟踪已取消</value>
+  </data>
+  <data name="Trace_Invalid" xml:space="preserve">
+    <value>主机名无效</value>
+  </data>
+  <data name="Trace_Complete" xml:space="preserve">
+    <value>路由跟踪完成</value>
+  </data>
+  <data name="Email_Notice" xml:space="preserve">
+    <value>通知：{0} {1} {2}</value>
+  </data>
+  <data name="Email_TestSubject" xml:space="preserve">
+    <value>[vmPing] 测试邮件通知</value>
+  </data>
+  <data name="Email_TestBody" xml:space="preserve">
+    <value>这是 vmPing 于 {0:F} 发送的测试邮件。</value>
+  </data>
+</root>

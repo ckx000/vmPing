@@ -13,7 +13,8 @@ namespace vmPing.Services
         public static IReadOnlyDictionary<string, string> Languages { get; } =
             new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase)
             {
-                [DefaultLanguage] = "English"
+                [DefaultLanguage] = "English",
+                ["zh-CN"] = "简体中文"
             };
 
         public static string Normalize(string language)

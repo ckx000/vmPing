@@ -343,6 +343,7 @@
       <LastGenOutput>Strings.Designer.cs</LastGenOutput>
       <SubType>Designer</SubType>
     </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Strings.zh-CN.resx" />
     <None Include="app.config" />
     <AppDesigner Include="Properties\" />
   </ItemGroup>
