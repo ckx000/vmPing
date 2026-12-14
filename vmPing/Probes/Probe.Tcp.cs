@@ -23,7 +23,7 @@ namespace vmPing.Probes
             if (!(int.TryParse(port, out portnumber) && portnumber >= 1 && portnumber <= 65535))
             {
                 // Error.
-                AddHistory("Invalid port number.");
+                AddHistory(Strings.Probe_InvalidPort);
 
                 StopProbe(ProbeStatus.Error);
                 return;
@@ -67,7 +67,7 @@ namespace vmPing.Probes
             }
             catch (Exception ex)
             {
-                AddHistory("Error: " + ex.Message);
+                AddHistory(Strings.Probe_Error + " " + ex.Message);
                 StopProbe(ProbeStatus.Error);
                 return;
             }
@@ -89,7 +89,7 @@ namespace vmPing.Probes
                 catch (Exception ex)
                 {
                     // Unexpected error ocurred. Report error and stop probe.
-                    AddHistory("Error: " + ex.Message);
+                    AddHistory(Strings.Probe_Error + " " + ex.Message);
                     StopProbe(ProbeStatus.Error);
                     return;
                 }

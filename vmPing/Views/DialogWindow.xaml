@@ -35,7 +35,7 @@
             <DockPanel Grid.Column="1" Margin="15,7,0,0">
                 <TextBlock x:Name="MessageHeader"
                            DockPanel.Dock="Top"
-                           Text="Warning"
+                           Text="{x:Static resource:Strings.DialogTitle_Warning}"
                            Foreground="{DynamicResource Theme.Text}"
                            VerticalAlignment="Center"
                            FontSize="15"
@@ -47,7 +47,7 @@
                            FontFamily="Arial"
                            Margin="0,15,0,0"
                            Foreground="{DynamicResource Theme.Text}"
-                           d:Text="This is warning text"
+                           d:Text="{x:Static resource:Strings.Ui_ThisIsWarningText}"
                            TextWrapping="Wrap"/>
             </DockPanel>
         </Grid>

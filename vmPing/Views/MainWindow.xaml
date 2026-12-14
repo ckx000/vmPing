@@ -235,7 +235,7 @@
                 </MenuItem>
                 <Separator/>
                 <!-- Menu: Multi-Input -->
-                <MenuItem Name="MultiInputMenu" Header="Multi-input" InputGestureText="F2">
+                <MenuItem Name="MultiInputMenu" Header="{x:Static resource:Strings.Ui_MultiInput}" InputGestureText="F2">
                     <MenuItem.Icon>
                         <Image Source="{DynamicResource icon.input-addresses}" VerticalAlignment="Center" Width="16" Height="16"/>
                     </MenuItem.Icon>
@@ -520,15 +520,15 @@
                                                 <ColumnDefinition Width="*"/>
                                             </Grid.ColumnDefinitions>
                                             <StackPanel Grid.Column="0" Orientation="Horizontal">
-                                                <TextBlock Text="Sent: " Opacity="0.8"/>
+                                                <TextBlock Text="{x:Static resource:Strings.Ui_Sent}" Opacity="0.8"/>
                                                 <TextBlock Text="{Binding Statistics.Sent, Mode=OneWay, UpdateSourceTrigger=PropertyChanged, NotifyOnTargetUpdated=True}"/>
                                             </StackPanel>
                                             <StackPanel Grid.Column="2" Orientation="Horizontal">
-                                                <TextBlock Text="Received: " Opacity="0.8"/>
+                                                <TextBlock Text="{x:Static resource:Strings.Ui_Received}" Opacity="0.8"/>
                                                 <TextBlock Text="{Binding Statistics.Received, Mode=OneWay, UpdateSourceTrigger=PropertyChanged, NotifyOnTargetUpdated=True}"/>
                                             </StackPanel>
                                             <StackPanel Grid.Column="4" Orientation="Horizontal">
-                                                <TextBlock Text="Lost: " Opacity="0.8"/>
+                                                <TextBlock Text="{x:Static resource:Strings.Ui_Lost}" Opacity="0.8"/>
                                                 <TextBlock Text="{Binding Statistics.Lost, Mode=OneWay, UpdateSourceTrigger=PropertyChanged, NotifyOnTargetUpdated=True}"/>
                                             </StackPanel>
                                         </Grid>

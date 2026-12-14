@@ -398,12 +398,12 @@ namespace vmPing.Views
             }
             if (!int.TryParse(FavoriteColumns.Text, out int columnCount) || columnCount < 1 || columnCount > 10)
             {
-                ShowError("Please enter a valid number of columns (between 1 and 10).", FavoriteColumns);
+                ShowError(Strings.Error_FavoriteColumns, FavoriteColumns);
                 return;
             }
             if (hostnames.Count == 0)
             {
-                ShowError("You have not entered any hosts. Provide at least one host for this favorite.", FavoriteHosts);
+                ShowError(Strings.Error_FavoriteHosts, FavoriteHosts);
                 return;
             }
 
@@ -478,7 +478,7 @@ namespace vmPing.Views
 
             string groupName = (string)group.Name;
             DialogWindow warningWindow = DialogWindow.WarningWindow(
-                message: $"Remove the group {groupName}? Its favorites won't be deleted.",
+                message: string.Format(Strings.ConfirmRemoveGroup, groupName),
                 confirmButtonText: Strings.DialogButton_Remove);
             warningWindow.Owner = this;
             if (warningWindow.ShowDialog() == true)
@@ -527,8 +527,8 @@ namespace vmPing.Views
             }
 
             DialogWindow warningWindow = DialogWindow.WarningWindow(
-                message: "You have unsaved changes. Close without saving?",
-                confirmButtonText: "Discard");
+                message: Strings.Ui_YouHaveUnsavedChangesCloseWithoutSaving,
+                confirmButtonText: Strings.DiscardChanges);
             warningWindow.Owner = this;
             if (warningWindow.ShowDialog() != true)
             {
@@ -593,7 +593,7 @@ namespace vmPing.Views
             }
             catch (Exception ex)
             {
-                DialogWindow dialog = DialogWindow.ErrorWindow($"File could not be opened: {ex.Message}");
+                DialogWindow dialog = DialogWindow.ErrorWindow(string.Format(Strings.Error_OpenFile, ex.Message));
                 dialog.Owner = this;
                 dialog.ShowDialog();
             }

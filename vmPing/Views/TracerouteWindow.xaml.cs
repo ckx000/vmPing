@@ -10,6 +10,7 @@ using System.Windows.Input;
 using vmPing.Configuration;
 using vmPing.Models;
 using vmPing.Services;
+using vmPing.Properties;
 
 namespace vmPing.Views
 {
@@ -46,7 +47,7 @@ namespace vmPing.Views
             if (_traceroute.IsActive)
             {
                 StopTrace();
-                TraceStatus.Text = "\u2022 Trace cancelled";
+                TraceStatus.Text = "\u2022 " + Strings.Trace_Cancelled;
                 Hostname.Focus();
                 return;
             }
@@ -60,7 +61,7 @@ namespace vmPing.Views
             TraceData.Columns[1].Width = new DataGridLength(100.0);
             TraceData.Columns[1].Width = new DataGridLength(1.0, DataGridLengthUnitType.Auto);
 
-            TraceStatus.Text = "Tracing route...";
+            TraceStatus.Text = Strings.Ui_TracingRoute;
             TraceStatus.Visibility = Visibility.Visible;
             _traceroute.Hops.Clear();
             _traceroute.IsActive = true;
@@ -90,7 +91,7 @@ namespace vmPing.Views
                     {
                         if (!token.IsCancellationRequested)
                         {
-                            TraceStatus.Text = "\u2022 Invalid hostname";
+                            TraceStatus.Text = "\u2022 " + Strings.Trace_Invalid;
                         }
                         return;
                     }
@@ -124,7 +125,7 @@ namespace vmPing.Views
 
                         if (reply.Status == IPStatus.Success)
                         {
-                            TraceStatus.Text = "\u2605 Trace complete";
+                            TraceStatus.Text = "\u2605 " + Strings.Trace_Complete;
                             break;
                         }
 
@@ -151,7 +152,7 @@ namespace vmPing.Views
             TracerouteHop hop = new TracerouteHop
             {
                 HopId = hopId,
-                HostAddress = reply.Status == IPStatus.TimedOut ? "Timed out" : reply.Address?.ToString(),
+                HostAddress = reply.Status == IPStatus.TimedOut ? Strings.Ui_TimedOut : reply.Address?.ToString(),
                 RoundTripTime = roundTripTime
             };
 

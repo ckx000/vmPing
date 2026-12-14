@@ -1005,11 +1005,11 @@ namespace vmPing.Views
 
             // Build context menu for tray icon.
             System.Windows.Forms.ContextMenuStrip menuStrip = new System.Windows.Forms.ContextMenuStrip();
-            System.Windows.Forms.ToolStripMenuItem menuOptions = new System.Windows.Forms.ToolStripMenuItem("Options");
+            System.Windows.Forms.ToolStripMenuItem menuOptions = new System.Windows.Forms.ToolStripMenuItem(Strings.Menu_Options);
             menuOptions.Click += (s, args) => OptionsExecute(null, null);
-            System.Windows.Forms.ToolStripMenuItem menuStatusHistory = new System.Windows.Forms.ToolStripMenuItem("Status history");
+            System.Windows.Forms.ToolStripMenuItem menuStatusHistory = new System.Windows.Forms.ToolStripMenuItem(Strings.StatusHistory_WindowTitle);
             menuStatusHistory.Click += (s, args) => StatusHistoryExecute(null, null);
-            System.Windows.Forms.ToolStripMenuItem menuExit = new System.Windows.Forms.ToolStripMenuItem("Exit vmPing");
+            System.Windows.Forms.ToolStripMenuItem menuExit = new System.Windows.Forms.ToolStripMenuItem(Strings.Ui_ExitVmPing);
             menuExit.Click += (s, args) =>
             {
                 SaveWindowPlacement();

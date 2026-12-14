@@ -63,18 +63,18 @@
             <Button Click="New_Click"
                     Width="85"
                     Style="{StaticResource ButtonStyle}"
-                    Content="_New"/>
+                    Content="{x:Static resource:Strings.Ui_New}"/>
             <Button Click="Edit_Click"
                     Margin="15,0"
                     Width="85"
                     Style="{StaticResource ButtonStyle}"
                     IsEnabled="{Binding ElementName=Aliases, Path=SelectedItems.Count}"
-                    Content="_Edit"/>
+                    Content="{x:Static resource:Strings.Ui_Edit}"/>
             <Button Click="Remove_Click"
                     Width="85"
                     Style="{StaticResource ButtonStyle}"
                     IsEnabled="{Binding ElementName=Aliases, Path=SelectedItems.Count}"
-                    Content="_Remove"/>
+                    Content="{x:Static resource:Strings.Ui_Remove}"/>
         </StackPanel>
     </Grid>
 </Window>

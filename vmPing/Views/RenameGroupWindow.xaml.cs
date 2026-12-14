@@ -1,6 +1,7 @@
 ﻿using System.Windows;
 using System.Windows.Input;
 using vmPing.Services;
+using vmPing.Properties;
 
 namespace vmPing.Views
 {
@@ -25,7 +26,7 @@ namespace vmPing.Views
             string newName = GroupName.Text.Trim();
             if (newName.Length == 0)
             {
-                DialogWindow errorWindow = DialogWindow.ErrorWindow("Please enter a name for the group.");
+                DialogWindow errorWindow = DialogWindow.ErrorWindow(Strings.Ui_PleaseEnterANameForTheGroup);
                 errorWindow.Owner = this;
                 errorWindow.ShowDialog();
                 GroupName.Focus();

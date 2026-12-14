@@ -13,6 +13,7 @@ using vmPing.Configuration;
 using vmPing.Models;
 using vmPing.Probes;
 using vmPing.Services;
+using vmPing.Properties;
 
 namespace vmPing.Views
 {
@@ -169,7 +170,7 @@ namespace vmPing.Views
         {
             using (System.Windows.Forms.SaveFileDialog exportDialog = new System.Windows.Forms.SaveFileDialog())
             {
-                exportDialog.Title = "Export";
+                exportDialog.Title = Strings.History_Export;
                 exportDialog.RestoreDirectory = true;
                 exportDialog.OverwritePrompt = true;
                 exportDialog.AddExtension = true;
@@ -218,7 +219,7 @@ namespace vmPing.Views
             }
             catch (Exception ex)
             {
-                DialogWindow errorWindow = DialogWindow.ErrorWindow($"Failed to write to '{filePath}'. {ex.Message}");
+                DialogWindow errorWindow = DialogWindow.ErrorWindow(string.Format(Strings.Error_WriteFile, filePath, ex.Message));
                 errorWindow.Owner = this;
                 errorWindow.ShowDialog();
             }
