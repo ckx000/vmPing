@@ -11,6 +11,9 @@ namespace vmPing
     {
         private void Application_Startup(object sender, StartupEventArgs e)
         {
+            // Startup messages use English until the saved preference is loaded.
+            LocalizationManager.Apply(LocalizationManager.DefaultLanguage);
+
             // Force software rendering. Otherwise application may have high GPU usage on some video cards.
             RenderOptions.ProcessRenderMode = System.Windows.Interop.RenderMode.SoftwareOnly;
 

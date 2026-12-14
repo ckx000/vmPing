@@ -136,11 +136,11 @@ namespace vmPing.Configuration
             }
         }
 
-        public static void Save()
+        public static bool Save()
         {
             if (!IsReady())
             {
-                return;
+                return false;
             }
 
             try
@@ -159,10 +159,12 @@ namespace vmPing.Configuration
                 root.Add(GenerateThemesNode());
 
                 WriteSafely(xd.Save);
+                return true;
             }
             catch (Exception ex)
             {
                 Util.ShowError($"{Strings.Error_WriteConfig} {ex.Message}");
+                return false;
             }
         }
 
@@ -280,6 +282,7 @@ namespace vmPing.Configuration
                 Node("IsMinimizeToTrayEnabled", ApplicationOptions.IsMinimizeToTrayEnabled),
                 Node("IsExitToTrayEnabled", ApplicationOptions.IsExitToTrayEnabled),
                 Node("IsAlwaysShowTrayIconEnabled", ApplicationOptions.IsAlwaysShowTrayIconEnabled),
+                Node("UiLanguage", ApplicationOptions.UiLanguage),
                 new XComment(" Theme: [System, Light, Dark] "),
                 Node("Theme", ApplicationOptions.Theme),
                 new XComment(" CustomTheme: the name of a theme under <themes>, or empty for the built-in colors "),
@@ -552,6 +555,7 @@ namespace vmPing.Configuration
             ApplyBool("IsMinimizeToTrayEnabled", v => ApplicationOptions.IsMinimizeToTrayEnabled = v, options);
             ApplyBool("IsExitToTrayEnabled", v => ApplicationOptions.IsExitToTrayEnabled = v, options);
             ApplyBool("IsAlwaysShowTrayIconEnabled", v => ApplicationOptions.IsAlwaysShowTrayIconEnabled = v, options);
+            ApplyString("UiLanguage", v => ApplicationOptions.UiLanguage = Services.LocalizationManager.Normalize(v), options);
             ApplyEnum<ThemeMode>("Theme", v => ApplicationOptions.Theme = v, options);
             ApplyString("CustomTheme", v => ApplicationOptions.CustomThemeName = v.Trim(), options);
             ApplyBool("IsProbeSpacingEnabled", v => ApplicationOptions.IsProbeSpacingEnabled = v, options);

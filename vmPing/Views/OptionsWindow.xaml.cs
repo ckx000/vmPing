@@ -28,6 +28,9 @@ namespace vmPing.Views
             InitializeComponent();
             ThemeManager.RegisterWindow(this);
 
+            LanguagePicker.ItemsSource = LocalizationManager.Languages;
+            LanguagePicker.SelectedValue = ApplicationOptions.UiLanguage;
+            LanguagePicker.SelectionChanged += StartupOption_Changed;
             PopulateGeneralOptions();
             PopulateStartupOptions();
             PopulateNotificationOptions();
@@ -311,7 +314,13 @@ namespace vmPing.Views
 
             if (SaveAsDefaults.IsChecked == true)
             {
-                ConfigFile.Save();
+                string previousLanguage = ApplicationOptions.UiLanguage;
+                ApplicationOptions.UiLanguage = (string)LanguagePicker.SelectedValue;
+                if (!ConfigFile.Save())
+                {
+                    ApplicationOptions.UiLanguage = previousLanguage;
+                    return;
+                }
             }
 
             DialogResult = true;

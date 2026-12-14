@@ -72,6 +72,8 @@ namespace vmPing.Configuration
         public static int ProbeFontSize { get; set; } = 11;
         public static int ToolFontSize { get; set; } = 16;
 
+        public static string UiLanguage { get; set; } = Services.LocalizationManager.DefaultLanguage;
+
         // Theme. CustomThemeName is the selected custom theme, or empty when a built-in theme is selected.
         public static ThemeMode Theme { get; set; } = ThemeMode.System;
         public static string CustomThemeName { get; set; } = string.Empty;

@@ -1021,6 +1021,19 @@
                 </ScrollViewer>
             </TabItem>
 
+            <!-- Tab: Language -->
+            <TabItem Header="{x:Static loc:Strings.Ui_Language}" Name="LanguageTab">
+                <StackPanel Margin="20,0,20,15">
+                    <TextBlock Text="{x:Static loc:Strings.Ui_Language}"
+                               Style="{StaticResource OptionHeaderTextStyle}"/>
+                    <ComboBox Name="LanguagePicker" Width="180" HorizontalAlignment="Left"
+                              Margin="0,10,0,0" SelectedValuePath="Key" DisplayMemberPath="Value"
+                              AutomationProperties.Name="{x:Static loc:Strings.Ui_Language}"/>
+                    <TextBlock Text="{x:Static loc:Strings.Ui_RestartVmPingToApply}"
+                               Margin="0,10,0,0" TextWrapping="Wrap"
+                               Foreground="{DynamicResource Theme.Text.Secondary}"/>
+                </StackPanel>
+            </TabItem>
         </TabControl>
 
 

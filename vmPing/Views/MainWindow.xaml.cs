@@ -39,6 +39,9 @@ namespace vmPing.Views
 
         public MainWindow()
         {
+            // Static XAML strings are evaluated during InitializeComponent.
+            ConfigFile.Load();
+            LocalizationManager.Apply(ApplicationOptions.UiLanguage);
             InitializeComponent();
             ThemeManager.RegisterWindow(this);
             ThemeManager.ThemeChanged += (sender, e) =>
@@ -55,7 +58,6 @@ namespace vmPing.Views
             InitializeCommandBindings();
             LoadFavorites();
             LoadAliases();
-            ConfigFile.Load();
             ThemeManager.SetMode(ApplicationOptions.Theme);
             ApplyStartupWindowPlacement();
             RefreshTrayIcon();
