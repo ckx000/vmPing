@@ -358,6 +358,25 @@
     </BootstrapperPackage>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- Build the normal satellites first. Only the portable build embeds them. -->
+  <Target Name="BuildPortable" DependsOnTargets="Build">
+    <MSBuild Projects="$(MSBuildProjectFullPath)" Targets="Build"
+             Properties="SatelliteRoot=$(TargetDir);OutputPath=$(OutputPath)portable\;IntermediateOutputPath=$(IntermediateOutputPath)portable\" />
+  </Target>
+  <PropertyGroup Condition="'$(SatelliteRoot)' != ''">
+    <DefineConstants>$(DefineConstants);PORTABLE</DefineConstants>
+  </PropertyGroup>
+  <Target Name="EmbedPortableSatellites" AfterTargets="SplitResourcesByCulture" Condition="'$(SatelliteRoot)' != ''">
+    <ItemGroup>
+      <_Translation Include="@(EmbeddedResource)" Condition="'%(EmbeddedResource.Culture)' != ''" />
+      <EmbeddedResource Remove="@(_Translation)" />
+      <EmbeddedResource Include="$(SatelliteRoot)%(_Translation.Culture)\$(TargetName).resources.dll">
+        <Type>Non-Resx</Type>
+        <WithCulture>false</WithCulture>
+        <LogicalName>$(TargetName).resources.%(_Translation.Culture).dll</LogicalName>
+      </EmbeddedResource>
+    </ItemGroup>
+  </Target>
   <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
        Other similar extension points exist, see Microsoft.Common.targets.
   <Target Name="BeforeBuild">
