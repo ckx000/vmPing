@@ -1,8 +1,11 @@
 # Translating vmPing
 
-English is the default on every system. The saved `UiLanguage` option takes
-effect on restart. Missing translations fall back through the .NET resource
-culture hierarchy to English.
+On first launch without a configuration file, vmPing uses the Windows UI
+language if supported. An empty `first-run.completed` file in the local
+configuration directory records that launch even if no settings are saved.
+Subsequent launches use the saved `UiLanguage` or English. Existing configurations
+without a language also use English. Changes take effect on restart.
+Missing translations fall back through the .NET resource hierarchy to English.
 
 ## Adding a language
 

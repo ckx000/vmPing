@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Globalization;
+using System.IO;
 using System.Reflection;
 using vmPing.Properties;
 
@@ -43,6 +44,32 @@ namespace vmPing.Services
             }
         }
 #endif
+
+        // vmPing.xml is optional. A user can launch repeatedly without ever saving settings.
+        public static string LanguageWithoutConfig(string directory)
+        {
+            string marker = Path.Combine(directory, "first-run.completed");
+            if (File.Exists(marker))
+            {
+                return DefaultLanguage;
+            }
+
+            try
+            {
+                Directory.CreateDirectory(directory);
+                // Only one instance should use the system language on simultaneous launches.
+                using (File.Open(marker, FileMode.CreateNew, FileAccess.Write))
+                {
+                    return Normalize(CultureInfo.CurrentUICulture.Name);
+                }
+            }
+            catch (Exception ex) when (ex is IOException || ex is UnauthorizedAccessException
+                || ex is System.Security.SecurityException)
+            {
+                // Another instance won the race or the profile is read-only.
+                return DefaultLanguage;
+            }
+        }
 
         public static string Normalize(string language)
         {
