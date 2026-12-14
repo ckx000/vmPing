@@ -1,10 +1,9 @@
 # Translating vmPing
 
-On first launch without a configuration file, vmPing uses the Windows UI
-language if supported. An empty `first-run.completed` file in the local
-configuration directory records that launch even if no settings are saved.
-Subsequent launches use the saved `UiLanguage` or English. Existing configurations
-without a language also use English. Changes take effect on restart.
+Without a configuration file, vmPing uses the Windows UI language on each
+launch if supported, otherwise English. With a configuration file, vmPing
+uses the saved `UiLanguage` or English if the setting is missing or invalid.
+Changes take effect on restart.
 Missing translations fall back through the .NET resource hierarchy to English.
 
 ## Adding a language

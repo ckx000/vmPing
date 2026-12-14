@@ -347,8 +347,8 @@ namespace vmPing.Configuration
         {
             if (!Exists())
             {
-                ApplicationOptions.UiLanguage = Services.LocalizationManager.LanguageWithoutConfig(
-                    Path.GetDirectoryName(FilePath));
+                ApplicationOptions.UiLanguage = Services.LocalizationManager.Normalize(
+                    System.Globalization.CultureInfo.CurrentUICulture.Name);
                 return;
             }
 
