@@ -271,7 +271,7 @@
     <value>路由跟踪</value>
   </data>
   <data name="Milliseconds_Symbol" xml:space="preserve">
-    <value>毫秒</value>
+    <value>ms</value>
   </data>
   <data name="NewAlias_Alias" xml:space="preserve">
     <value>别名</value>
@@ -346,7 +346,7 @@
     <value>开放</value>
   </data>
   <data name="Probe_Reply" xml:space="preserve">
-    <value>收到回复，来自</value>
+    <value>回复自</value>
   </data>
   <data name="Probe_StartDnsLookup" xml:space="preserve">
     <value>正在解析 {0}：</value>
