@@ -24,8 +24,8 @@ namespace vmPing.Views
             {
                 _originalHost = hostname;
                 NewAlias.Text = alias;
-                Title = "Edit alias";
-                Header.Text = "Edit an alias";
+                Title = Strings.Tooltip_EditAlias;
+                Header.Text = Strings.Ui_EditAnAlias;
                 RemoveButton.Visibility = Visibility.Visible;
             }
 

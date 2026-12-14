@@ -54,7 +54,7 @@ namespace vmPing.Views
             }
             if (_hostList.Count == 0)
             {
-                ShowError("There are no hosts to save. Enter at least one host first.");
+                ShowError(Strings.Error_NoHosts);
                 return;
             }
 

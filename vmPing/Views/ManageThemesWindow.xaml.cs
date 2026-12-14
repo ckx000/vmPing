@@ -11,6 +11,7 @@ using System.Xml;
 using vmPing.Configuration;
 using vmPing.Interop;
 using vmPing.Services;
+using vmPing.Properties;
 
 namespace vmPing.Views
 {
@@ -18,7 +19,7 @@ namespace vmPing.Views
     // Built-in themes are read-only, and Duplicate makes an editable copy. Nothing changes until OK.
     public partial class ManageThemesWindow : Window
     {
-        private const string ThemeFileFilter = "vmPing theme (*.xml)|*.xml|All files|*.*";
+        private static string ThemeFileFilter => Strings.ThemeFilter;
 
         private readonly ObservableCollection<ColorTheme> _themes;
 
@@ -188,7 +189,7 @@ namespace vmPing.Views
             string filePath;
             using (System.Windows.Forms.OpenFileDialog importDialog = new System.Windows.Forms.OpenFileDialog())
             {
-                importDialog.Title = "Import theme";
+                importDialog.Title = Strings.Ui_ImportTheme;
                 importDialog.RestoreDirectory = true;
                 importDialog.Filter = ThemeFileFilter;
                 if (importDialog.ShowDialog() != System.Windows.Forms.DialogResult.OK)
@@ -209,13 +210,13 @@ namespace vmPing.Views
             }
             catch (Exception ex)
             {
-                ShowError($"The theme couldn't be imported. {ex.Message}", null);
+                ShowError(string.Format(Strings.Error_ImportTheme, ex.Message), null);
                 return;
             }
 
             if (theme == null)
             {
-                ShowError("This file isn't a vmPing theme.", null);
+                ShowError(Strings.Ui_ThisFileIsnTAVmPingTheme, null);
                 return;
             }
 
@@ -237,13 +238,13 @@ namespace vmPing.Views
             string name = _shownTheme.Name?.Trim() ?? string.Empty;
             if (name.Length == 0)
             {
-                ShowError("Please enter a name for the theme.", ThemeName);
+                ShowError(Strings.Ui_PleaseEnterANameForTheTheme, ThemeName);
                 return;
             }
 
             using (System.Windows.Forms.SaveFileDialog exportDialog = new System.Windows.Forms.SaveFileDialog())
             {
-                exportDialog.Title = "Export theme";
+                exportDialog.Title = Strings.Ui_ExportTheme;
                 exportDialog.RestoreDirectory = true;
                 exportDialog.OverwritePrompt = true;
                 exportDialog.AddExtension = true;
@@ -271,7 +272,7 @@ namespace vmPing.Views
                 }
                 catch (Exception ex)
                 {
-                    ShowError($"The theme couldn't be exported. {ex.Message}", null);
+                    ShowError(string.Format(Strings.Error_ExportTheme, ex.Message), null);
                 }
             }
         }
@@ -310,15 +311,15 @@ namespace vmPing.Views
                 string problem = null;
                 if (name.Length == 0)
                 {
-                    problem = "Please enter a name for the theme.";
+                    problem = Strings.Ui_PleaseEnterANameForTheTheme;
                 }
                 else if (ColorTheme.IsBuiltInName(name))
                 {
-                    problem = $"\"{name}\" is the name of a built-in theme. Please choose another name.";
+                    problem = string.Format(Strings.Error_ThemeName, name);
                 }
                 else if (_themes.Any(t => t != theme && !t.IsBuiltIn && string.Equals(t.Name?.Trim(), name, StringComparison.OrdinalIgnoreCase)))
                 {
-                    problem = $"There's already a theme named \"{name}\". Please choose another name.";
+                    problem = string.Format(Strings.Error_ThemeDuplicate, name);
                 }
 
                 if (problem != null)
@@ -339,7 +340,7 @@ namespace vmPing.Views
             {
                 if (control is TextBox box && !Util.IsValidHtmlColor(box.Text))
                 {
-                    ShowError("Please enter a valid HTML color code.  Accepted formats are #RGB, #RRGGBB, and #AARRGGBB.  Example: #3266CF", box);
+                    ShowError(Strings.Error_Color, box);
                     box.SelectAll();
                     return false;
                 }

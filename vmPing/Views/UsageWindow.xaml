@@ -1,5 +1,6 @@
 ﻿<Window x:Class="vmPing.Views.UsageWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:loc="clr-namespace:vmPing.Properties"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
@@ -53,12 +54,12 @@
                 </StackPanel>
             </StackPanel>
             <TextBlock Margin="0,20,0,0"
-                       Text="Command line usage:"
+                       Text="{x:Static loc:Strings.Usage_Title}"
                        FontSize="14"
                        FontWeight="SemiBold"/>
-            <TextBlock Text="vmPing [OPTIONS] [HOSTNAME...] [FILE...]"/>
+            <TextBlock Text="{x:Static loc:Strings.Ui_VmPingOPTIONSHOSTNAMEFILE}"/>
             <TextBlock Margin="0,20,0,0"
-                       Text="Options:"
+                       Text="{x:Static loc:Strings.Ui_Options}"
                        FontSize="14"
                        FontWeight="SemiBold"/>
             <DockPanel>
@@ -66,9 +67,9 @@
                            Text="-i &lt;interval>"/>
                 <StackPanel>
                     <TextBlock Style="{StaticResource Desc}"
-                               Text="Specifies the interval, in seconds, between pings."/>
+                               Text="{x:Static loc:Strings.Ui_SpecifiesTheIntervalInSecondsBetweenPings}"/>
                     <TextBlock Style="{StaticResource Desc}"
-                               Text="Valid range: 1 to 86400 (1 second to 24 hours)."/>
+                               Text="{x:Static loc:Strings.Ui_ValidRange1To864001SecondTo24Hours}"/>
                 </StackPanel>
             </DockPanel>
             <DockPanel Margin="0,5,0,0">
@@ -76,35 +77,35 @@
                            Text="-w &lt;timeout>"/>
                 <StackPanel>
                     <TextBlock Style="{StaticResource Desc}"
-                               Text="Set the timeout, in seconds, for each ping request."/>
+                               Text="{x:Static loc:Strings.Ui_SetTheTimeoutInSecondsForEachPingRequest}"/>
                     <TextBlock Style="{StaticResource Desc}"
-                               Text="Valid range: 1 to 60 seconds."/>
+                               Text="{x:Static loc:Strings.Ui_ValidRange1To60Seconds}"/>
                 </StackPanel>
             </DockPanel>
             <DockPanel Margin="0,5,0,0">
                 <TextBlock Style="{StaticResource Arg}"
                            Text="-minimized"/>
                 <TextBlock Style="{StaticResource Desc}"
-                           Text="Start the application in a minimized state."/>
+                           Text="{x:Static loc:Strings.Ui_StartTheApplicationInAMinimizedState}"/>
             </DockPanel>
             <DockPanel Margin="0,5,0,0">
                 <TextBlock Style="{StaticResource Arg}"
-                           Text="&lt;hostname>"/>
+                           Text="{x:Static loc:Strings.Ui_Hostname}"/>
                 <StackPanel>
                     <TextBlock Style="{StaticResource Desc}"
-                               Text="A hostname or IP address to ping."/>
+                               Text="{x:Static loc:Strings.Ui_AHostnameOrIPAddressToPing}"/>
                     <TextBlock Style="{StaticResource Desc}"
-                               Text="You can provide multiple hostnames."/>
+                               Text="{x:Static loc:Strings.Ui_YouCanProvideMultipleHostnames}"/>
                 </StackPanel>
             </DockPanel>
             <DockPanel Margin="0,5,0,0">
                 <TextBlock Style="{StaticResource Arg}"
-                           Text="&lt;file>"/>
+                           Text="{x:Static loc:Strings.Ui_File}"/>
                 <TextBlock Style="{StaticResource Desc}"
-                           Text="The path to a text file containing hostnames or IP addresses to ping. Wrap the path in quotes if it contains spaces. You can provide multiple files."/>
+                           Text="{x:Static loc:Strings.Usage_File}"/>
             </DockPanel>
             <TextBlock Margin="0,20,0,0"
-                       Text="Examples:"
+                       Text="{x:Static loc:Strings.Ui_Examples}"
                        FontSize="14"
                        FontWeight="SemiBold"/>
             <TextBlock Text="vmPing.exe -i 5 -w 2 192.168.0.1 172.16.50.1 10.2.0.32"/>
@@ -120,7 +121,7 @@
                         Width="100"
                         IsCancel="True"
                         IsDefault="True"
-                        Content="OK"/>
+                        Content="{x:Static loc:Strings.DialogButton_OK}"/>
             </StackPanel>
         </Border>
     </Grid>

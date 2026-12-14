@@ -275,18 +275,14 @@ namespace vmPing.Probes
 
             // Display stats and round trip times.
             AddHistory(string.Empty);
-            AddHistory(
-                $"Sent {Statistics.Sent}, " +
-                $"Received {Statistics.Received}, " +
-                $"Lost {Statistics.Sent - Statistics.Received} " +
-                $"({(100 * (Statistics.Sent - Statistics.Received)) / Statistics.Sent}% loss)");
+            var lost = Statistics.Sent - Statistics.Received;
+            AddHistory(string.Format(Strings.Probe_Summary, Statistics.Sent, Statistics.Received,
+                lost, (100 * lost) / Statistics.Sent));
 
             if (Statistics.Received > 0)
             {
-                AddHistory(
-                    $"Minimum ({Statistics.MinimumTime}{Strings.Milliseconds_Symbol}), " +
-                    $"Maximum ({Statistics.MaximumTime}{Strings.Milliseconds_Symbol}), " +
-                    $"Average ({Statistics.AverageTime:0.##}{Strings.Milliseconds_Symbol})");
+                AddHistory(string.Format(Strings.Probe_Times, Statistics.MinimumTime, Statistics.MaximumTime,
+                    Statistics.AverageTime, Strings.Milliseconds_Symbol));
             }
 
             AddHistory(" ");

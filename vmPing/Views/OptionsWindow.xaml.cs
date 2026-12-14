@@ -13,6 +13,7 @@ using System.Windows.Input;
 using vmPing.Configuration;
 using vmPing.Interop;
 using vmPing.Services;
+using vmPing.Properties;
 
 namespace vmPing.Views
 {
@@ -27,6 +28,8 @@ namespace vmPing.Views
             InitializeComponent();
             ThemeManager.RegisterWindow(this);
 
+            LanguagePicker.SelectedValue = ApplicationOptions.UiLanguage;
+            LanguagePicker.SelectionChanged += StartupOption_Changed;
             PopulateGeneralOptions();
             PopulateStartupOptions();
             PopulateNotificationOptions();
@@ -66,7 +69,7 @@ namespace vmPing.Views
             DialogWindow errorWindow;
             if (isWarning)
             {
-                errorWindow = DialogWindow.WarningWindow(message, "Save");
+                errorWindow = DialogWindow.WarningWindow(message, Strings.DialogButton_Save);
             }
             else
             {
@@ -112,7 +115,7 @@ namespace vmPing.Views
             PingInterval.Text = pingInterval.ToString();
             PingTimeout.Text = pingTimeout.ToString();
             AlertThreshold.Text = ApplicationOptions.AlertThreshold.ToString();
-            PingIntervalUnits.Text = pingIntervalUnits;
+            PingIntervalUnits.SelectedValue = pingIntervalUnits;
 
             // High latency detection.
             switch (ApplicationOptions.LatencyDetectionMode)
@@ -310,7 +313,13 @@ namespace vmPing.Views
 
             if (SaveAsDefaults.IsChecked == true)
             {
-                ConfigFile.Save();
+                string previousLanguage = ApplicationOptions.UiLanguage;
+                ApplicationOptions.UiLanguage = (string)LanguagePicker.SelectedValue;
+                if (!ConfigFile.Save())
+                {
+                    ApplicationOptions.UiLanguage = previousLanguage;
+                    return;
+                }
             }
 
             DialogResult = true;
@@ -334,7 +343,7 @@ namespace vmPing.Views
 
         private int GetPingIntervalMultiplier()
         {
-            switch (PingIntervalUnits.Text)
+            switch (PingIntervalUnits.SelectedValue)
             {
                 case "minutes":
                     return 1000 * 60;
@@ -352,17 +361,17 @@ namespace vmPing.Views
             if (!int.TryParse(PingInterval.Text, out int pingInterval) || pingInterval < 1
                 || (long)pingInterval * GetPingIntervalMultiplier() > MaxIntervalMilliseconds)
             {
-                ShowError("Please enter a ping interval between 1 second and 24 hours.", GeneralTab, PingInterval);
+                ShowError(Strings.Error_Interval, GeneralTab, PingInterval);
                 return false;
             }
             if (!IsInRange(PingTimeout.Text, 1, 60))
             {
-                ShowError("Please enter a ping timeout between 1 and 60 seconds.", GeneralTab, PingTimeout);
+                ShowError(Strings.Error_Timeout, GeneralTab, PingTimeout);
                 return false;
             }
             if (!IsInRange(AlertThreshold.Text, 1, 60))
             {
-                ShowError("Please enter a number of missed replies between 1 and 60.", GeneralTab, AlertThreshold);
+                ShowError(Strings.Error_MissedReplies, GeneralTab, AlertThreshold);
                 return false;
             }
 
@@ -371,12 +380,12 @@ namespace vmPing.Views
             {
                 if (!IsInRange(HighLatencyMilliseconds.Text, 1, 60000))
                 {
-                    ShowError("Please enter a high latency threshold between 1 and 60,000 milliseconds.", GeneralTab, HighLatencyMilliseconds);
+                    ShowError(Strings.Error_HighLatency, GeneralTab, HighLatencyMilliseconds);
                     return false;
                 }
                 if (!IsInRange(HighLatencyTriggerCount.Text, 1, 60))
                 {
-                    ShowError("Please enter a number of slow replies between 1 and 60.", GeneralTab, HighLatencyTriggerCount);
+                    ShowError(Strings.Error_SlowReplies, GeneralTab, HighLatencyTriggerCount);
                     return false;
                 }
             }
@@ -411,12 +420,12 @@ namespace vmPing.Views
             {
                 if (!IsInRange(FixedWindowWidth.Text, 350, 9999))
                 {
-                    ShowError("Please enter a window width between 350 and 9999.", StartupTab, FixedWindowWidth);
+                    ShowError(Strings.Ui_PleaseEnterAWindowWidthBetween350And9999, StartupTab, FixedWindowWidth);
                     return false;
                 }
                 if (!IsInRange(FixedWindowHeight.Text, 200, 9999))
                 {
-                    ShowError("Please enter a window height between 200 and 9999.", StartupTab, FixedWindowHeight);
+                    ShowError(Strings.Ui_PleaseEnterAWindowHeightBetween200And9999, StartupTab, FixedWindowHeight);
                     return false;
                 }
             }
@@ -425,12 +434,12 @@ namespace vmPing.Views
             {
                 if (!IsInRange(FixedWindowLeft.Text, -9999, 9999))
                 {
-                    ShowError("Please enter a window left position between -9999 and 9999.", StartupTab, FixedWindowLeft);
+                    ShowError(Strings.Error_WindowLeft, StartupTab, FixedWindowLeft);
                     return false;
                 }
                 if (!IsInRange(FixedWindowTop.Text, -9999, 9999))
                 {
-                    ShowError("Please enter a window top position between -9999 and 9999.", StartupTab, FixedWindowTop);
+                    ShowError(Strings.Error_WindowTop, StartupTab, FixedWindowTop);
                     return false;
                 }
             }
@@ -443,12 +452,12 @@ namespace vmPing.Views
 
             if (!IsInRange(InitialProbeCount.Text, 1, 20))
             {
-                ShowError("Please enter an initial probe count between 1 and 20.", StartupTab, InitialProbeCount);
+                ShowError(Strings.Error_ProbeCount, StartupTab, InitialProbeCount);
                 return false;
             }
             if (!IsInRange(InitialColumnCount.Text, 1, 10))
             {
-                ShowError("Please enter an initial column count between 1 and 10.", StartupTab, InitialColumnCount);
+                ShowError(Strings.Error_ColumnCount, StartupTab, InitialColumnCount);
                 return false;
             }
 
@@ -502,7 +511,7 @@ namespace vmPing.Views
                 && PopupsDisabledOption.IsChecked != true
                 && !IsInRange(AutoDismissInterval.Text, 1, 99))
             {
-                ShowError("Please enter a number of seconds between 1 and 99 for closing popups.", PopupAlertsTab, AutoDismissInterval);
+                ShowError(Strings.Error_ClosePopup, PopupAlertsTab, AutoDismissInterval);
                 return false;
             }
 
@@ -535,17 +544,17 @@ namespace vmPing.Views
         {
             if (!IsInRange(TTL.Text, 1, 255))
             {
-                ShowError("Please enter a valid time to live (TTL) between 1 and 255.", AdvancedTab, TTL);
+                ShowError(Strings.Error_Ttl, AdvancedTab, TTL);
                 return false;
             }
             if (PacketSizeOption.IsChecked == true && !IsInRange(PacketSize.Text, 0, 65500))
             {
-                ShowError("Please enter a valid data size between 0 and 65,500.", AdvancedTab, PacketSize);
+                ShowError(Strings.Ui_PleaseEnterAValidDataSizeBetween0And65500, AdvancedTab, PacketSize);
                 return false;
             }
             if (UseCustomPacketOption.IsChecked == true && HasControlCharacters(PacketData.Text))
             {
-                ShowError("Custom packet data can't contain control characters, other than tabs and new lines.", AdvancedTab, PacketData);
+                ShowError(Strings.Error_PacketData, AdvancedTab, PacketData);
                 return false;
             }
 
@@ -594,27 +603,27 @@ namespace vmPing.Views
 
             if (SmtpServer.Text.Length == 0)
             {
-                ShowError("Please enter a valid SMTP server address.", EmailAlertsTab, SmtpServer);
+                ShowError(Strings.Ui_PleaseEnterAValidSMTPServerAddress, EmailAlertsTab, SmtpServer);
                 return false;
             }
             if (!IsInRange(SmtpPort.Text, 1, 65535))
             {
-                ShowError("Please enter a valid port number for your SMTP server.", EmailAlertsTab, SmtpPort);
+                ShowError(Strings.Error_SmtpPort, EmailAlertsTab, SmtpPort);
                 return false;
             }
             if (EmailRecipientAddress.Text.Length == 0)
             {
-                ShowError("Please enter a valid recipient email address. This address will receive email alerts from vmPing.", EmailAlertsTab, EmailRecipientAddress);
+                ShowError(Strings.Error_Recipient, EmailAlertsTab, EmailRecipientAddress);
                 return false;
             }
             if (EmailFromAddress.Text.Length == 0)
             {
-                ShowError("Please enter a valid 'from' address. This address appears as the sender for any alerts that are sent.", EmailAlertsTab, EmailFromAddress);
+                ShowError(Strings.Error_Sender, EmailAlertsTab, EmailFromAddress);
                 return false;
             }
             if (SmtpPassword.Password.Length > 0 && SmtpUsername.Text.Trim().Length == 0)
             {
-                ShowError("Please enter a username to go with the password.", EmailAlertsTab, SmtpUsername);
+                ShowError(Strings.Ui_PleaseEnterAUsernameToGoWithThePassword, EmailAlertsTab, SmtpUsername);
                 return false;
             }
 
@@ -642,12 +651,12 @@ namespace vmPing.Views
         {
             if (IsAudioDownAlertEnabled.IsChecked == true && !File.Exists(AudioDownFilePath.Text))
             {
-                ShowError("The specified path does not exist. Please enter a valid path.", AudioAlertTab, AudioDownFilePath);
+                ShowError(Strings.Error_MissingPath, AudioAlertTab, AudioDownFilePath);
                 return false;
             }
             if (IsAudioUpAlertEnabled.IsChecked == true && !File.Exists(AudioUpFilePath.Text))
             {
-                ShowError("The specified path does not exist. Please enter a valid path.", AudioAlertTab, AudioUpFilePath);
+                ShowError(Strings.Error_MissingPath, AudioAlertTab, AudioUpFilePath);
                 return false;
             }
 
@@ -680,14 +689,14 @@ namespace vmPing.Views
             string folder = LogFolder.Text.Trim();
             if (!Directory.Exists(folder))
             {
-                ShowError("The log folder does not exist. Please choose an existing folder.", LogOutputTab, LogFolder);
+                ShowError(Strings.Error_MissingLogFolder, LogOutputTab, LogFolder);
                 return false;
             }
 
             // Check now that vmPing can write there, instead of failing later when the first line is logged.
             if (!CanWriteToFolder(folder, out string error))
             {
-                ShowError($"vmPing can't write to the log folder. {error}", LogOutputTab, LogFolder);
+                ShowError(string.Format(Strings.Error_LogFolder, error), LogOutputTab, LogFolder);
                 return false;
             }
 
@@ -794,7 +803,7 @@ namespace vmPing.Views
         private async void TestEmail_Click(object sender, RoutedEventArgs e)
         {
             TestEmailButton.IsEnabled = false;
-            TestEmailButton.Content = "Sending...";
+            TestEmailButton.Content = Strings.Ui_Sending;
             string serverAddress = SmtpServer.Text;
             string serverPort = SmtpPort.Text;
             bool isSslEnabled = IsSmtpSslEnabled.IsChecked == true;
@@ -822,9 +831,9 @@ namespace vmPing.Views
                             {
                                 DialogWindow dialogWindow = new DialogWindow(
                                     DialogWindow.DialogIcon.Info,
-                                    "Email test",
-                                    "A test email was sent.",
-                                    "OK",
+                                    Strings.Ui_EmailTest,
+                                    Strings.Ui_ATestEmailWasSent,
+                                    Strings.DialogButton_OK,
                                     false)
                                 {
                                     Owner = this
@@ -840,18 +849,18 @@ namespace vmPing.Views
                         {
                             if (IsLoaded)
                             {
-                                ShowError($"Test failed: {ex.Message}", EmailAlertsTab, TestEmailButton);
+                                ShowError(string.Format(Strings.Error_Test, ex.Message), EmailAlertsTab, TestEmailButton);
                             }
                         }));
                 }
             });
             TestEmailButton.IsEnabled = true;
-            TestEmailButton.Content = "Send test email";
+            TestEmailButton.Content = Strings.Ui_SendTestEmail;
         }
 
         private void BrowseLogFolder_Click(object sender, RoutedEventArgs e)
         {
-            string folder = FolderPicker.Show(this, "Select a folder for the log files", LogFolder.Text.Trim());
+            string folder = FolderPicker.Show(this, Strings.Ui_SelectAFolderForTheLogFiles, LogFolder.Text.Trim());
             if (folder != null)
             {
                 LogFolder.Text = folder;
@@ -863,7 +872,7 @@ namespace vmPing.Views
             string folder = LogFolder.Text.Trim();
             if (!Directory.Exists(folder))
             {
-                ShowError("The log folder does not exist. Please choose an existing folder.", LogOutputTab, LogFolder);
+                ShowError(Strings.Error_MissingLogFolder, LogOutputTab, LogFolder);
                 return;
             }
 
@@ -884,10 +893,10 @@ namespace vmPing.Views
         {
             using (System.Windows.Forms.OpenFileDialog audiofileDialog = new System.Windows.Forms.OpenFileDialog())
             {
-                audiofileDialog.Title = "Select an audio file";
+                audiofileDialog.Title = Strings.Ui_SelectAnAudioFile;
                 audiofileDialog.RestoreDirectory = true;
                 audiofileDialog.Multiselect = false;
-                audiofileDialog.Filter = "WAV files (*.wav)|*.wav|All files|*.*";
+                audiofileDialog.Filter = Strings.WavFilter;
                 audiofileDialog.DefaultExt = ".wav";
 
                 if (audiofileDialog.ShowDialog() == System.Windows.Forms.DialogResult.OK)
@@ -918,7 +927,7 @@ namespace vmPing.Views
             }
             catch
             {
-                ShowError("Unable to play audio file.", AudioAlertTab, AudioAlertTab);
+                ShowError(Strings.Ui_UnableToPlayAudioFile, AudioAlertTab, AudioAlertTab);
             }
         }
 

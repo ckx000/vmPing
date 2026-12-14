@@ -495,4 +495,976 @@
   <data name="Tooltip_IsolatedView" xml:space="preserve">
     <value>Open isolated view</value>
   </data>
+  <data name="Ui_NewAlias" xml:space="preserve">
+    <value>New alias</value>
+  </data>
+  <data name="Ui_Remove" xml:space="preserve">
+    <value>_Remove</value>
+  </data>
+  <data name="Ui_Save" xml:space="preserve">
+    <value>_Save</value>
+  </data>
+  <data name="Ui_ThisIsWarningText" xml:space="preserve">
+    <value>This is warning text</value>
+  </data>
+  <data name="Ui_PacketsSent" xml:space="preserve">
+    <value>Packets sent:</value>
+  </data>
+  <data name="Ui_PacketsReceived" xml:space="preserve">
+    <value>Packets received:</value>
+  </data>
+  <data name="Ui_PacketsLost" xml:space="preserve">
+    <value>Packets lost:</value>
+  </data>
+  <data name="Ui_FloodInProgress" xml:space="preserve">
+    <value>Flood in progress...</value>
+  </data>
+  <data name="Flood_Description" xml:space="preserve">
+    <value>This tool will send a continuous stream of ICMP ping packets to the destination host.</value>
+  </data>
+  <data name="Flood_Traffic" xml:space="preserve">
+    <value>It typically will not generate any more than 32 kilobytes per second of network traffic.</value>
+  </data>
+  <data name="Ui_VmPingHelp" xml:space="preserve">
+    <value>vmPing help</value>
+  </data>
+  <data name="Ui_Intro" xml:space="preserve">
+    <value>Intro</value>
+  </data>
+  <data name="Ui_BasicUsage" xml:space="preserve">
+    <value>Basic usage</value>
+  </data>
+  <data name="Ui_ExtraFeatures" xml:space="preserve">
+    <value>Extra features</value>
+  </data>
+  <data name="Ui_CommandLineUsage" xml:space="preserve">
+    <value>Command line usage</value>
+  </data>
+  <data name="Help_Intro" xml:space="preserve">
+    <value>vmPing is a network utility that allows you to quickly monitor the availability of multiple hosts.</value>
+  </data>
+  <data name="Help_Resize" xml:space="preserve">
+    <value>Host monitors are easily added and removed, and dynamically resize with the application window.</value>
+  </data>
+  <data name="Help_ColorCoding" xml:space="preserve">
+    <value>Color-coding allows you to tell at a glance the status of each host.</value>
+  </data>
+  <data name="Ui_ApplicationOverview" xml:space="preserve">
+    <value>Application overview</value>
+  </data>
+  <data name="Ui_MonitorAHost" xml:space="preserve">
+    <value>Monitor a host</value>
+  </data>
+  <data name="Help_StartPing" xml:space="preserve">
+    <value>Enter a hostname or IP address into the textbox, then press Enter or click Ping.</value>
+  </data>
+  <data name="Help_StopPing" xml:space="preserve">
+    <value>vmPing will continuosly ping the host until you click Stop.</value>
+  </data>
+  <data name="Help_Output" xml:space="preserve">
+    <value>Responses are displayed in the output area above the textbox.</value>
+  </data>
+  <data name="Help_StatusColors" xml:space="preserve">
+    <value>The output section will turn green when the host is responding and red when it is not responding.</value>
+  </data>
+  <data name="Help_ErrorColor" xml:space="preserve">
+    <value>If an error occurrs, the output area will turn orange.</value>
+  </data>
+  <data name="Ui_AddAHostMonitor" xml:space="preserve">
+    <value>Add a host monitor</value>
+  </data>
+  <data name="Ui_RemoveAHostMonitor" xml:space="preserve">
+    <value>Remove a host monitor</value>
+  </data>
+  <data name="Help_HoverClose" xml:space="preserve">
+    <value>When you hover your mouse over a host monitor, an X icon will appear in the top-right corner.</value>
+  </data>
+  <data name="Ui_ClickTheXIconToRemoveThatInstance" xml:space="preserve">
+    <value>Click the X icon to remove that instance.</value>
+  </data>
+  <data name="Ui_Columns" xml:space="preserve">
+    <value>Columns</value>
+  </data>
+  <data name="Help_ColumnSlider" xml:space="preserve">
+    <value>Click Columns in the menu bar then move the slider to the desired number of columns.</value>
+  </data>
+  <data name="Help_ColumnCount" xml:space="preserve">
+    <value>This sets the number of host monitors to display in a single row.</value>
+  </data>
+  <data name="Ui_AdditionalRowsWillBeCreatedAsNeeded" xml:space="preserve">
+    <value>Additional rows will be created as needed.</value>
+  </data>
+  <data name="Ui_PortMonitor" xml:space="preserve">
+    <value>Port monitor</value>
+  </data>
+  <data name="Help_PortSyntax" xml:space="preserve">
+    <value>To monitor a specific TCP port, simply enter the hostname or IP address followed by a colon and the desired port number.</value>
+  </data>
+  <data name="Help_PortOutput" xml:space="preserve">
+    <value>vmPing will then continuously try to connect to the given port and display whether or not the connection is successful.</value>
+  </data>
+  <data name="Ui_Example" xml:space="preserve">
+    <value>Example -</value>
+  </data>
+  <data name="Ui_LabelsCommentsAndNotes" xml:space="preserve">
+    <value>Labels, comments and notes</value>
+  </data>
+  <data name="Help_Labels" xml:space="preserve">
+    <value>Hosts can be entered with a label, a comment, or a note. This works in a probe, in favorites,</value>
+  </data>
+  <data name="Help_LabelSources" xml:space="preserve">
+    <value>in the multi-input window, in host files, and on the command line.</value>
+  </data>
+  <data name="Help_Trace" xml:space="preserve">
+    <value>The trace route utility is used to measure network delays and determine the path taken to the given destination host.</value>
+  </data>
+  <data name="Help_TraceShortcut" xml:space="preserve">
+    <value>The utility can be accessed from the dropdown icon in the top right or by pressing Ctrl-T.</value>
+  </data>
+  <data name="Help_Flood" xml:space="preserve">
+    <value>The flood host utility is used to generate a significant amount of ICMP packets.</value>
+  </data>
+  <data name="Help_FloodRate" xml:space="preserve">
+    <value>To limit the flow, the utility waits until a reply is received before sending the next ICMP packet.</value>
+  </data>
+  <data name="Help_FloodShortcut" xml:space="preserve">
+    <value>The utility can be accessed from dropdown icon in the top right or by pressing Ctrl-F.</value>
+  </data>
+  <data name="Ui_PingInterval" xml:space="preserve">
+    <value>Ping interval</value>
+  </data>
+  <data name="Help_Interval" xml:space="preserve">
+    <value>The time to wait between sending each packet.  The time can be specified in seconds, minutes, or hours.</value>
+  </data>
+  <data name="Ui_PingTimeout" xml:space="preserve">
+    <value>Ping timeout</value>
+  </data>
+  <data name="Ui_TheMaximumTimeToWaitForAResponseInSeconds" xml:space="preserve">
+    <value>The maximum time to wait for a response, in seconds.</value>
+  </data>
+  <data name="Ui_SendEmailWhenHostGoesDownOrUp" xml:space="preserve">
+    <value>Send email when host goes down or up</value>
+  </data>
+  <data name="Help_MailAlerts" xml:space="preserve">
+    <value>Send an email each time a host changes status (from down to up or from up to down).</value>
+  </data>
+  <data name="Help_MailSettings" xml:space="preserve">
+    <value>A mail server, recipient email address, and from email address must all be specified.</value>
+  </data>
+  <data name="Ui_KeepWindowAlwaysOnTop" xml:space="preserve">
+    <value>Keep window always on top</value>
+  </data>
+  <data name="Help_Topmost" xml:space="preserve">
+    <value>The vmPing window will remain on top of all other application windows.</value>
+  </data>
+  <data name="Ui_Logging" xml:space="preserve">
+    <value>Logging</value>
+  </data>
+  <data name="Ui_ChooseALogFolderThenTurnOnEitherLog" xml:space="preserve">
+    <value>Choose a log folder, then turn on either log.</value>
+  </data>
+  <data name="Help_OutputFile" xml:space="preserve">
+    <value>Ping output is written to one file for each host, named &lt;hostname&gt;.txt.</value>
+  </data>
+  <data name="Ui_StatusChangesAreWrittenToVmPingStatusTxt" xml:space="preserve">
+    <value>Status changes are written to vmPing-status.txt.</value>
+  </data>
+  <data name="Help_LogAppend" xml:space="preserve">
+    <value>If a file already exists, new lines are added to the end.</value>
+  </data>
+  <data name="Ui_UsageVmPingIIntervalWTimeoutTargetHost" xml:space="preserve">
+    <value>Usage: vmPing [-i interval] [-w timeout] [&lt;target_host&gt;...]</value>
+  </data>
+  <data name="Ui_Click" xml:space="preserve">
+    <value>Click</value>
+  </data>
+  <data name="Ui_AddHost" xml:space="preserve">
+    <value>Add host</value>
+  </data>
+  <data name="Ui_FromTheMenuBarOrUseTheKeyboardShortcut" xml:space="preserve">
+    <value>from the menu bar, or use the keyboard shortcut,</value>
+  </data>
+  <data name="Ui_WillMonitorPort80OnSERVER01" xml:space="preserve">
+    <value> , will monitor port 80 on SERVER01.</value>
+  </data>
+  <data name="Help_LabelExample" xml:space="preserve">
+    <value> - Pings 10.0.0.1 and shows "Core switch" in place of the address.</value>
+  </data>
+  <data name="Ui_ACommentShownAsALabelTileAndNeverPinged" xml:space="preserve">
+    <value> - A comment. Shown as a label tile and never pinged.</value>
+  </data>
+  <data name="Ui_ANoteIgnoredCompletelyInListsOfHosts" xml:space="preserve">
+    <value> - A note. Ignored completely, in lists of hosts.</value>
+  </data>
+  <data name="Ui_Sent" xml:space="preserve">
+    <value>Sent: </value>
+  </data>
+  <data name="Ui_Received" xml:space="preserve">
+    <value>Received: </value>
+  </data>
+  <data name="Ui_Lost" xml:space="preserve">
+    <value>Lost: </value>
+  </data>
+  <data name="Ui_MultiInput" xml:space="preserve">
+    <value>Multi-input</value>
+  </data>
+  <data name="Ui_New" xml:space="preserve">
+    <value>_New</value>
+  </data>
+  <data name="Ui_Edit" xml:space="preserve">
+    <value>_Edit</value>
+  </data>
+  <data name="Ui_RenameGroup" xml:space="preserve">
+    <value>Rename group...</value>
+  </data>
+  <data name="Ui_RemoveGroup" xml:space="preserve">
+    <value>Remove group</value>
+  </data>
+  <data name="Ui_NoFavoritesYet" xml:space="preserve">
+    <value>No favorites yet.</value>
+  </data>
+  <data name="Ui_DuplicateWithShortcut" xml:space="preserve">
+    <value>D_uplicate</value>
+  </data>
+  <data name="Ui_Delete" xml:space="preserve">
+    <value>_Delete</value>
+  </data>
+  <data name="Ui_Group" xml:space="preserve">
+    <value>Group</value>
+  </data>
+  <data name="Ui_Optional" xml:space="preserve">
+    <value>(optional)</value>
+  </data>
+  <data name="Ui_Hosts" xml:space="preserve">
+    <value>Hosts</value>
+  </data>
+  <data name="Ui_UnsavedChanges" xml:space="preserve">
+    <value>Unsaved changes</value>
+  </data>
+  <data name="Ui_Revert" xml:space="preserve">
+    <value>_Revert</value>
+  </data>
+  <data name="Favorites_Choose" xml:space="preserve">
+    <value>Select a favorite to edit it, or click New to create one.</value>
+  </data>
+  <data name="Ui_Open" xml:space="preserve">
+    <value>_Open</value>
+  </data>
+  <data name="Ui_Close" xml:space="preserve">
+    <value>_Close</value>
+  </data>
+  <data name="Favorites_HostFormat" xml:space="preserve">
+    <value>Enter one host per line, or separate them with commas.</value>
+  </data>
+  <data name="Favorites_LabelFormat" xml:space="preserve">
+    <value>To label a host, add # and a name after it, like 10.0.0.1 # Router. Start a line with # to make it a comment.</value>
+  </data>
+  <data name="Ui_HaveATextFileOfHostsDragAndDropItHere" xml:space="preserve">
+    <value>Have a text file of hosts? Drag and drop it here.</value>
+  </data>
+  <data name="Ui_ManageThemes" xml:space="preserve">
+    <value>Manage themes</value>
+  </data>
+  <data name="Ui_Duplicate" xml:space="preserve">
+    <value>Duplicate</value>
+  </data>
+  <data name="Theme_Delete" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="Ui_Import" xml:space="preserve">
+    <value>Import...</value>
+  </data>
+  <data name="Ui_Export" xml:space="preserve">
+    <value>Export...</value>
+  </data>
+  <data name="Theme_BuiltInHint" xml:space="preserve">
+    <value>Built-in themes can't be changed. Duplicate one to make your own.</value>
+  </data>
+  <data name="Ui_Background" xml:space="preserve">
+    <value>Background</value>
+  </data>
+  <data name="Ui_Text" xml:space="preserve">
+    <value>Text</value>
+  </data>
+  <data name="Ui_Statistics" xml:space="preserve">
+    <value>Statistics</value>
+  </data>
+  <data name="Ui_Inactive" xml:space="preserve">
+    <value>Inactive</value>
+  </data>
+  <data name="Ui_Up" xml:space="preserve">
+    <value>Up</value>
+  </data>
+  <data name="Ui_Down" xml:space="preserve">
+    <value>Down</value>
+  </data>
+  <data name="Ui_Tool" xml:space="preserve">
+    <value>Tool</value>
+  </data>
+  <data name="Ui_PickAColor" xml:space="preserve">
+    <value>Pick a color</value>
+  </data>
+  <data name="Ui_InputAddresses" xml:space="preserve">
+    <value>Input addresses</value>
+  </data>
+  <data name="Ui_EnterAddressesToPing" xml:space="preserve">
+    <value>Enter addresses to ping</value>
+  </data>
+  <data name="MultiInput_Hint" xml:space="preserve">
+    <value>Enter one address per line, or separate them with commas. To label a host, add # and a name after it.</value>
+  </data>
+  <data name="Ui_PressCtrlEnterToStartPinging" xml:space="preserve">
+    <value>Press Ctrl+Enter to start pinging.</value>
+  </data>
+  <data name="Ui_NewConfiguration" xml:space="preserve">
+    <value>New configuration</value>
+  </data>
+  <data name="Config_CreateMessage" xml:space="preserve">
+    <value>To save your settings, a new configuration file is needed.</value>
+  </data>
+  <data name="Ui_TheFileWillBeStoredHere" xml:space="preserve">
+    <value>The file will be stored here:</value>
+  </data>
+  <data name="Ui_PortableMode" xml:space="preserve">
+    <value>Portable mode</value>
+  </data>
+  <data name="Config_PortableHint" xml:space="preserve">
+    <value>Select 'Portable mode' to save your configuration alongside vmPing.exe.</value>
+  </data>
+  <data name="Ui_Monitoring" xml:space="preserve">
+    <value>Monitoring</value>
+  </data>
+  <data name="Ui_Language" xml:space="preserve">
+    <value>Language</value>
+  </data>
+  <data name="Ui_RestartVmPingToApply" xml:space="preserve">
+    <value>Restart vmPing to apply.</value>
+  </data>
+  <data name="Options_Interval" xml:space="preserve">
+    <value>Ping interval:</value>
+  </data>
+  <data name="Ui_Seconds" xml:space="preserve">
+    <value>seconds</value>
+  </data>
+  <data name="Ui_Minutes" xml:space="preserve">
+    <value>minutes</value>
+  </data>
+  <data name="Ui_Hours" xml:space="preserve">
+    <value>hours</value>
+  </data>
+  <data name="Options_Timeout" xml:space="preserve">
+    <value>Ping timeout:</value>
+  </data>
+  <data name="Ui_DownDetection" xml:space="preserve">
+    <value>Down detection</value>
+  </data>
+  <data name="Ui_MarkAHostDownAfter" xml:space="preserve">
+    <value>Mark a host down after</value>
+  </data>
+  <data name="Ui_MissedReplies" xml:space="preserve">
+    <value>missed replies</value>
+  </data>
+  <data name="Ui_HighLatencyDetection" xml:space="preserve">
+    <value>High latency detection</value>
+  </data>
+  <data name="Ui_Off" xml:space="preserve">
+    <value>Off</value>
+  </data>
+  <data name="Ui_Dynamic" xml:space="preserve">
+    <value>Dynamic</value>
+  </data>
+  <data name="Ui_Fixed" xml:space="preserve">
+    <value>Fixed</value>
+  </data>
+  <data name="Ui_MarkAHostSlowAfter" xml:space="preserve">
+    <value>Mark a host slow after</value>
+  </data>
+  <data name="Ui_SlowReplies" xml:space="preserve">
+    <value>slow replies</value>
+  </data>
+  <data name="Ui_Advanced" xml:space="preserve">
+    <value>Advanced</value>
+  </data>
+  <data name="Ui_AdvancedPingOptions" xml:space="preserve">
+    <value>Advanced ping options</value>
+  </data>
+  <data name="Ui_TimeToLive" xml:space="preserve">
+    <value>Time to live:</value>
+  </data>
+  <data name="Ui_Hops" xml:space="preserve">
+    <value>hops</value>
+  </data>
+  <data name="Ui_DataSize" xml:space="preserve">
+    <value>Data size</value>
+  </data>
+  <data name="Ui_Bytes" xml:space="preserve">
+    <value>bytes</value>
+  </data>
+  <data name="Ui_CustomData" xml:space="preserve">
+    <value>Custom data</value>
+  </data>
+  <data name="Ui_TotalPacketSize" xml:space="preserve">
+    <value>Total packet size:</value>
+  </data>
+  <data name="Ui_DonTFragment" xml:space="preserve">
+    <value>Don't fragment</value>
+  </data>
+  <data name="Ui_Popups" xml:space="preserve">
+    <value>Popups</value>
+  </data>
+  <data name="Ui_ShowPopupAlerts" xml:space="preserve">
+    <value>Show popup alerts:</value>
+  </data>
+  <data name="Ui_OnlyWhileVmPingIsMinimized" xml:space="preserve">
+    <value>Only while vmPing is minimized</value>
+  </data>
+  <data name="Ui_ClosePopupsAfter" xml:space="preserve">
+    <value>Close popups after</value>
+  </data>
+  <data name="Ui_Email" xml:space="preserve">
+    <value>Email</value>
+  </data>
+  <data name="Ui_EmailAlerts" xml:space="preserve">
+    <value>Email alerts</value>
+  </data>
+  <data name="Ui_EnableEmailAlerts" xml:space="preserve">
+    <value>Enable email alerts</value>
+  </data>
+  <data name="Ui_ServerInformation" xml:space="preserve">
+    <value>Server information</value>
+  </data>
+  <data name="Ui_SMTPServer" xml:space="preserve">
+    <value>SMTP server</value>
+  </data>
+  <data name="Ui_UseSTARTTLS" xml:space="preserve">
+    <value>Use STARTTLS</value>
+  </data>
+  <data name="Ui_Username" xml:space="preserve">
+    <value>Username</value>
+  </data>
+  <data name="Ui_Password" xml:space="preserve">
+    <value>Password</value>
+  </data>
+  <data name="Ui_EmailAddresses" xml:space="preserve">
+    <value>Email addresses</value>
+  </data>
+  <data name="Ui_FromAddress" xml:space="preserve">
+    <value>From address</value>
+  </data>
+  <data name="Ui_RecipientAddress" xml:space="preserve">
+    <value>Recipient address</value>
+  </data>
+  <data name="Ui_SendTestEmail" xml:space="preserve">
+    <value>Send test email</value>
+  </data>
+  <data name="Ui_Sounds" xml:space="preserve">
+    <value>Sounds</value>
+  </data>
+  <data name="Ui_SoundAlerts" xml:space="preserve">
+    <value>Sound alerts</value>
+  </data>
+  <data name="Ui_PlayASoundWhenAHostGoesDown" xml:space="preserve">
+    <value>Play a sound when a host goes down</value>
+  </data>
+  <data name="Ui_ChooseAWavFile" xml:space="preserve">
+    <value>Choose a .wav file</value>
+  </data>
+  <data name="Ui_Browse" xml:space="preserve">
+    <value>Browse...</value>
+  </data>
+  <data name="Ui_Play" xml:space="preserve">
+    <value>Play</value>
+  </data>
+  <data name="Ui_PlayASoundWhenAHostComesBackUp" xml:space="preserve">
+    <value>Play a sound when a host comes back up</value>
+  </data>
+  <data name="Ui_SavePingOutputOneFilePerHost" xml:space="preserve">
+    <value>Save ping output (one file per host)</value>
+  </data>
+  <data name="Ui_SaveStatusChangesVmPingStatusTxt" xml:space="preserve">
+    <value>Save status changes (vmPing-status.txt)</value>
+  </data>
+  <data name="Ui_LogFolder" xml:space="preserve">
+    <value>Log folder</value>
+  </data>
+  <data name="Ui_OpenFolder" xml:space="preserve">
+    <value>Open folder</value>
+  </data>
+  <data name="Ui_Window" xml:space="preserve">
+    <value>Window</value>
+  </data>
+  <data name="Ui_AlwaysOnTop" xml:space="preserve">
+    <value>Always on top</value>
+  </data>
+  <data name="Ui_SystemTray" xml:space="preserve">
+    <value>System tray</value>
+  </data>
+  <data name="Ui_MinimizeToTray" xml:space="preserve">
+    <value>Minimize to tray</value>
+  </data>
+  <data name="Ui_CloseToTray" xml:space="preserve">
+    <value>Close to tray</value>
+  </data>
+  <data name="Ui_AlwaysShowTrayIcon" xml:space="preserve">
+    <value>Always show tray icon</value>
+  </data>
+  <data name="Ui_Startup" xml:space="preserve">
+    <value>Startup</value>
+  </data>
+  <data name="Ui_WhenVmPingOpens" xml:space="preserve">
+    <value>When vmPing opens:</value>
+  </data>
+  <data name="Ui_ShowEmptyProbes" xml:space="preserve">
+    <value>Show empty probes</value>
+  </data>
+  <data name="Ui_OpenTheMultiInputWindow" xml:space="preserve">
+    <value>Open the multi-input window</value>
+  </data>
+  <data name="Ui_LoadAFavorite" xml:space="preserve">
+    <value>Load a favorite</value>
+  </data>
+  <data name="Ui_Probes" xml:space="preserve">
+    <value>Probes:</value>
+  </data>
+  <data name="Options_Columns" xml:space="preserve">
+    <value>Columns:</value>
+  </data>
+  <data name="Ui_SelectAFavorite" xml:space="preserve">
+    <value>Select a favorite:</value>
+  </data>
+  <data name="Ui_StartMinimized" xml:space="preserve">
+    <value>Start minimized</value>
+  </data>
+  <data name="Ui_WindowSize" xml:space="preserve">
+    <value>Window size</value>
+  </data>
+  <data name="Ui_RememberTheLastSize" xml:space="preserve">
+    <value>Remember the last size</value>
+  </data>
+  <data name="Ui_FixedSize" xml:space="preserve">
+    <value>Fixed size:</value>
+  </data>
+  <data name="Ui_Width" xml:space="preserve">
+    <value>Width</value>
+  </data>
+  <data name="Ui_Height" xml:space="preserve">
+    <value>Height</value>
+  </data>
+  <data name="Ui_WindowPosition" xml:space="preserve">
+    <value>Window position</value>
+  </data>
+  <data name="Ui_LetWindowsChoose" xml:space="preserve">
+    <value>Let Windows choose</value>
+  </data>
+  <data name="Ui_RememberTheLastPosition" xml:space="preserve">
+    <value>Remember the last position</value>
+  </data>
+  <data name="Ui_FixedPosition" xml:space="preserve">
+    <value>Fixed position:</value>
+  </data>
+  <data name="Ui_Left" xml:space="preserve">
+    <value>Left</value>
+  </data>
+  <data name="Ui_Top" xml:space="preserve">
+    <value>Top</value>
+  </data>
+  <data name="Ui_Appearance" xml:space="preserve">
+    <value>Appearance</value>
+  </data>
+  <data name="Ui_Theme" xml:space="preserve">
+    <value>Theme</value>
+  </data>
+  <data name="Options_ManageThemes" xml:space="preserve">
+    <value>Manage themes...</value>
+  </data>
+  <data name="Options_Probes" xml:space="preserve">
+    <value>Probes</value>
+  </data>
+  <data name="Ui_SpaceBetweenProbes" xml:space="preserve">
+    <value>Space between probes</value>
+  </data>
+  <data name="Ui_KeepTheseSettingsNextTimeVmPingStarts" xml:space="preserve">
+    <value>Keep these settings next time vmPing starts</value>
+  </data>
+  <data name="Ui_SlowWhen" xml:space="preserve">
+    <value>Slow when</value>
+  </data>
+  <data name="Ui_SlowWhenAReplyTakes" xml:space="preserve">
+    <value>Slow when a reply takes</value>
+  </data>
+  <data name="Ui_MsSlowerThanItsFastestReply" xml:space="preserve">
+    <value>ms slower than its fastest reply</value>
+  </data>
+  <data name="Ui_MsOrLonger" xml:space="preserve">
+    <value>ms or longer</value>
+  </data>
+  <data name="Tooltip_TtlTitle" xml:space="preserve">
+    <value>Time to live</value>
+  </data>
+  <data name="Ui_SavePingOutput" xml:space="preserve">
+    <value>Save ping output</value>
+  </data>
+  <data name="Ui_SaveStatusChanges" xml:space="preserve">
+    <value>Save status changes</value>
+  </data>
+  <data name="Tooltip_Latency" xml:space="preserve">
+    <value>Get an alert when a host is still up but replying slowly.</value>
+  </data>
+  <data name="Tooltip_Dynamic" xml:space="preserve">
+    <value>Dynamic: a reply is slow when it takes longer than the host's fastest reply plus the threshold.</value>
+  </data>
+  <data name="Tooltip_Fixed" xml:space="preserve">
+    <value>Fixed: a reply is slow when it takes as long as the threshold or longer.</value>
+  </data>
+  <data name="Tooltip_Ttl" xml:space="preserve">
+    <value>How many routers a ping can pass through before it's dropped. Each router along the way counts as one hop.</value>
+  </data>
+  <data name="Tooltip_Fragment" xml:space="preserve">
+    <value>Tells routers to drop a packet that's too big instead of splitting it up.</value>
+  </data>
+  <data name="Tooltip_Mtu" xml:space="preserve">
+    <value>Tip: turn this on and adjust the packet size to find the largest packet your network can carry (the MTU).</value>
+  </data>
+  <data name="Tooltip_Popup" xml:space="preserve">
+    <value>A small popup appears in the lower-right corner of your screen when a host goes down or comes back up.</value>
+  </data>
+  <data name="Tooltip_PopupModes" xml:space="preserve">
+    <value>Show them always, only while vmPing is minimized, or turn them off.</value>
+  </data>
+  <data name="Tooltip_Email" xml:space="preserve">
+    <value>Send an email every time a host goes down or comes back up.</value>
+  </data>
+  <data name="Tooltip_LogOutput" xml:space="preserve">
+    <value>Save each host's ping output to its own text file (hostname.txt) in the log folder.</value>
+  </data>
+  <data name="Tooltip_StatusChanges" xml:space="preserve">
+    <value>Record each time a host goes down or comes back up in vmPing-status.txt in the log folder.</value>
+  </data>
+  <data name="Tooltip_TabSeparated" xml:space="preserve">
+    <value>The file is tab separated, so it opens neatly in Excel or imports into a database.</value>
+  </data>
+  <data name="Ui_KeepVmPingVisibleAboveYourOtherWindows" xml:space="preserve">
+    <value>Keep vmPing visible above your other windows.</value>
+  </data>
+  <data name="Tooltip_Minimize" xml:space="preserve">
+    <value>Minimizing vmPing sends it to the system tray instead of the taskbar. Click the tray icon to bring it back.</value>
+  </data>
+  <data name="Tooltip_TrayIcon" xml:space="preserve">
+    <value>Can't see the icon? Windows may hide it under the ^ arrow. To keep it showing, open the taskbar settings and turn vmPing on under the system tray icons. (Steps vary by Windows version.)</value>
+  </data>
+  <data name="Tooltip_CloseToTray" xml:space="preserve">
+    <value>Closing the window keeps vmPing running in the system tray. To quit, right-click the tray icon and choose Exit vmPing.</value>
+  </data>
+  <data name="Tooltip_AlwaysTray" xml:space="preserve">
+    <value>Keep vmPing's icon in the system tray all the time, not just when it's minimized or closed to the tray. Click the icon to bring vmPing to the front.</value>
+  </data>
+  <data name="Ui_OpenVmPingMinimizedToTheTaskbar" xml:space="preserve">
+    <value>Open vmPing minimized to the taskbar.</value>
+  </data>
+  <data name="Tooltip_StartInTray" xml:space="preserve">
+    <value>If Minimize to tray is also on, vmPing starts hidden in the system tray instead.</value>
+  </data>
+  <data name="Tooltip_FirstInstance" xml:space="preserve">
+    <value>This only applies to the first copy. If vmPing is already running, a new copy opens normally.</value>
+  </data>
+  <data name="Tooltip_Spacing" xml:space="preserve">
+    <value>Add a small gap between probes and round their corners. Turn it off to fit probes edge to edge, with a thin line between them.</value>
+  </data>
+  <data name="Ui_OpenStatusHistoryWindow" xml:space="preserve">
+    <value>Open status history window</value>
+  </data>
+  <data name="Group_Rename" xml:space="preserve">
+    <value>Rename group</value>
+  </data>
+  <data name="Ui_EnterANewNameForTheGroup" xml:space="preserve">
+    <value>Enter a new name for the group</value>
+  </data>
+  <data name="Ui_Timestamp" xml:space="preserve">
+    <value>Timestamp</value>
+  </data>
+  <data name="Ui_Address" xml:space="preserve">
+    <value>Address</value>
+  </data>
+  <data name="Ui_Status" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="Ui_Filter" xml:space="preserve">
+    <value>Filter</value>
+  </data>
+  <data name="Ui_Include" xml:space="preserve">
+    <value>Include</value>
+  </data>
+  <data name="Ui_Start" xml:space="preserve">
+    <value>Start</value>
+  </data>
+  <data name="Ui_Latency" xml:space="preserve">
+    <value>Latency</value>
+  </data>
+  <data name="History_Export" xml:space="preserve">
+    <value>Export</value>
+  </data>
+  <data name="Ui_TraceRouteToDestination" xml:space="preserve">
+    <value>Trace route to destination</value>
+  </data>
+  <data name="Ui_EnterTargetAddress" xml:space="preserve">
+    <value>Enter target address</value>
+  </data>
+  <data name="Ui_Hop" xml:space="preserve">
+    <value>Hop</value>
+  </data>
+  <data name="Ui_IPAddress" xml:space="preserve">
+    <value>IP address</value>
+  </data>
+  <data name="Ui_RTT" xml:space="preserve">
+    <value>RTT</value>
+  </data>
+  <data name="Usage_Title" xml:space="preserve">
+    <value>Command line usage:</value>
+  </data>
+  <data name="Ui_VmPingOPTIONSHOSTNAMEFILE" xml:space="preserve">
+    <value>vmPing [OPTIONS] [HOSTNAME...] [FILE...]</value>
+  </data>
+  <data name="Ui_Options" xml:space="preserve">
+    <value>Options:</value>
+  </data>
+  <data name="Ui_SpecifiesTheIntervalInSecondsBetweenPings" xml:space="preserve">
+    <value>Specifies the interval, in seconds, between pings.</value>
+  </data>
+  <data name="Ui_ValidRange1To864001SecondTo24Hours" xml:space="preserve">
+    <value>Valid range: 1 to 86400 (1 second to 24 hours).</value>
+  </data>
+  <data name="Ui_SetTheTimeoutInSecondsForEachPingRequest" xml:space="preserve">
+    <value>Set the timeout, in seconds, for each ping request.</value>
+  </data>
+  <data name="Ui_ValidRange1To60Seconds" xml:space="preserve">
+    <value>Valid range: 1 to 60 seconds.</value>
+  </data>
+  <data name="Ui_StartTheApplicationInAMinimizedState" xml:space="preserve">
+    <value>Start the application in a minimized state.</value>
+  </data>
+  <data name="Ui_Hostname" xml:space="preserve">
+    <value>&lt;hostname&gt;</value>
+  </data>
+  <data name="Ui_AHostnameOrIPAddressToPing" xml:space="preserve">
+    <value>A hostname or IP address to ping.</value>
+  </data>
+  <data name="Ui_YouCanProvideMultipleHostnames" xml:space="preserve">
+    <value>You can provide multiple hostnames.</value>
+  </data>
+  <data name="Ui_File" xml:space="preserve">
+    <value>&lt;file&gt;</value>
+  </data>
+  <data name="Usage_File" xml:space="preserve">
+    <value>The path to a text file containing hostnames or IP addresses to ping. Wrap the path in quotes if it contains spaces. You can provide multiple files.</value>
+  </data>
+  <data name="Ui_Examples" xml:space="preserve">
+    <value>Examples:</value>
+  </data>
+  <data name="Ui_Sending" xml:space="preserve">
+    <value>Sending...</value>
+  </data>
+  <data name="Ui_EmailTest" xml:space="preserve">
+    <value>Email test</value>
+  </data>
+  <data name="Ui_ATestEmailWasSent" xml:space="preserve">
+    <value>A test email was sent.</value>
+  </data>
+  <data name="Ui_SelectAFolderForTheLogFiles" xml:space="preserve">
+    <value>Select a folder for the log files</value>
+  </data>
+  <data name="Ui_SelectAnAudioFile" xml:space="preserve">
+    <value>Select an audio file</value>
+  </data>
+  <data name="Ui_UnableToPlayAudioFile" xml:space="preserve">
+    <value>Unable to play audio file.</value>
+  </data>
+  <data name="Error_Interval" xml:space="preserve">
+    <value>Please enter a ping interval between 1 second and 24 hours.</value>
+  </data>
+  <data name="Error_Timeout" xml:space="preserve">
+    <value>Please enter a ping timeout between 1 and 60 seconds.</value>
+  </data>
+  <data name="Error_MissedReplies" xml:space="preserve">
+    <value>Please enter a number of missed replies between 1 and 60.</value>
+  </data>
+  <data name="Error_HighLatency" xml:space="preserve">
+    <value>Please enter a high latency threshold between 1 and 60,000 milliseconds.</value>
+  </data>
+  <data name="Error_SlowReplies" xml:space="preserve">
+    <value>Please enter a number of slow replies between 1 and 60.</value>
+  </data>
+  <data name="Ui_PleaseEnterAWindowWidthBetween350And9999" xml:space="preserve">
+    <value>Please enter a window width between 350 and 9999.</value>
+  </data>
+  <data name="Ui_PleaseEnterAWindowHeightBetween200And9999" xml:space="preserve">
+    <value>Please enter a window height between 200 and 9999.</value>
+  </data>
+  <data name="Error_WindowLeft" xml:space="preserve">
+    <value>Please enter a window left position between -9999 and 9999.</value>
+  </data>
+  <data name="Error_WindowTop" xml:space="preserve">
+    <value>Please enter a window top position between -9999 and 9999.</value>
+  </data>
+  <data name="Error_ProbeCount" xml:space="preserve">
+    <value>Please enter an initial probe count between 1 and 20.</value>
+  </data>
+  <data name="Error_ColumnCount" xml:space="preserve">
+    <value>Please enter an initial column count between 1 and 10.</value>
+  </data>
+  <data name="Error_ClosePopup" xml:space="preserve">
+    <value>Please enter a number of seconds between 1 and 99 for closing popups.</value>
+  </data>
+  <data name="Error_Ttl" xml:space="preserve">
+    <value>Please enter a valid time to live (TTL) between 1 and 255.</value>
+  </data>
+  <data name="Ui_PleaseEnterAValidDataSizeBetween0And65500" xml:space="preserve">
+    <value>Please enter a valid data size between 0 and 65,500.</value>
+  </data>
+  <data name="Error_PacketData" xml:space="preserve">
+    <value>Custom packet data can't contain control characters, other than tabs and new lines.</value>
+  </data>
+  <data name="Ui_PleaseEnterAValidSMTPServerAddress" xml:space="preserve">
+    <value>Please enter a valid SMTP server address.</value>
+  </data>
+  <data name="Error_SmtpPort" xml:space="preserve">
+    <value>Please enter a valid port number for your SMTP server.</value>
+  </data>
+  <data name="Error_Recipient" xml:space="preserve">
+    <value>Please enter a valid recipient email address. This address will receive email alerts from vmPing.</value>
+  </data>
+  <data name="Error_Sender" xml:space="preserve">
+    <value>Please enter a valid 'from' address. This address appears as the sender for any alerts that are sent.</value>
+  </data>
+  <data name="Ui_PleaseEnterAUsernameToGoWithThePassword" xml:space="preserve">
+    <value>Please enter a username to go with the password.</value>
+  </data>
+  <data name="Error_MissingPath" xml:space="preserve">
+    <value>The specified path does not exist. Please enter a valid path.</value>
+  </data>
+  <data name="Error_MissingLogFolder" xml:space="preserve">
+    <value>The log folder does not exist. Please choose an existing folder.</value>
+  </data>
+  <data name="Ui_EditAnAlias" xml:space="preserve">
+    <value>Edit an alias</value>
+  </data>
+  <data name="Ui_TracingRoute" xml:space="preserve">
+    <value>Tracing route...</value>
+  </data>
+  <data name="Ui_TimedOut" xml:space="preserve">
+    <value>Timed out</value>
+  </data>
+  <data name="Ui_ExitVmPing" xml:space="preserve">
+    <value>Exit vmPing</value>
+  </data>
+  <data name="Ui_PleaseDropOnlyOneFileAtATime" xml:space="preserve">
+    <value>Please drop only one file at a time.</value>
+  </data>
+  <data name="Ui_PleaseEnterANameForTheGroup" xml:space="preserve">
+    <value>Please enter a name for the group.</value>
+  </data>
+  <data name="Error_FavoriteColumns" xml:space="preserve">
+    <value>Please enter a valid number of columns (between 1 and 10).</value>
+  </data>
+  <data name="Error_FavoriteHosts" xml:space="preserve">
+    <value>You have not entered any hosts. Provide at least one host for this favorite.</value>
+  </data>
+  <data name="Ui_YouHaveUnsavedChangesCloseWithoutSaving" xml:space="preserve">
+    <value>You have unsaved changes. Close without saving?</value>
+  </data>
+  <data name="Ui_ImportTheme" xml:space="preserve">
+    <value>Import theme</value>
+  </data>
+  <data name="Ui_ExportTheme" xml:space="preserve">
+    <value>Export theme</value>
+  </data>
+  <data name="Ui_ThisFileIsnTAVmPingTheme" xml:space="preserve">
+    <value>This file isn't a vmPing theme.</value>
+  </data>
+  <data name="Ui_PleaseEnterANameForTheTheme" xml:space="preserve">
+    <value>Please enter a name for the theme.</value>
+  </data>
+  <data name="Error_NoHosts" xml:space="preserve">
+    <value>There are no hosts to save. Enter at least one host first.</value>
+  </data>
+  <data name="Ui_BuiltIn" xml:space="preserve">
+    <value>Built-in</value>
+  </data>
+  <data name="Ui_Light" xml:space="preserve">
+    <value>Light</value>
+  </data>
+  <data name="Ui_Dark" xml:space="preserve">
+    <value>Dark</value>
+  </data>
+  <data name="Ui_UseWindowsSetting" xml:space="preserve">
+    <value>Use Windows setting</value>
+  </data>
+  <data name="ConfirmRemoveGroup" xml:space="preserve">
+    <value>Remove the group {0}? Its favorites won't be deleted.</value>
+  </data>
+  <data name="DiscardChanges" xml:space="preserve">
+    <value>Discard</value>
+  </data>
+  <data name="Error_OpenFile" xml:space="preserve">
+    <value>File could not be opened: {0}</value>
+  </data>
+  <data name="Error_ImportTheme" xml:space="preserve">
+    <value>The theme couldn't be imported. {0}</value>
+  </data>
+  <data name="Error_ExportTheme" xml:space="preserve">
+    <value>The theme couldn't be exported. {0}</value>
+  </data>
+  <data name="Error_ThemeName" xml:space="preserve">
+    <value>"{0}" is the name of a built-in theme. Please choose another name.</value>
+  </data>
+  <data name="Error_ThemeDuplicate" xml:space="preserve">
+    <value>There's already a theme named "{0}". Please choose another name.</value>
+  </data>
+  <data name="Error_Color" xml:space="preserve">
+    <value>Please enter a valid HTML color code.  Accepted formats are #RGB, #RRGGBB, and #AARRGGBB.  Example: #3266CF</value>
+  </data>
+  <data name="Error_LogFolder" xml:space="preserve">
+    <value>vmPing can't write to the log folder. {0}</value>
+  </data>
+  <data name="Error_Test" xml:space="preserve">
+    <value>Test failed: {0}</value>
+  </data>
+  <data name="Error_WriteFile" xml:space="preserve">
+    <value>Failed to write to '{0}'. {1}</value>
+  </data>
+  <data name="Error_LogDisabled" xml:space="preserve">
+    <value>Failed writing to log file. Logging has been disabled. Error: {0}</value>
+  </data>
+  <data name="Error_AudioDisabled" xml:space="preserve">
+    <value>Failed to play audio file. Audio alerts have been disabled. Error: {0}</value>
+  </data>
+  <data name="WavFilter" xml:space="preserve">
+    <value>WAV files (*.wav)|*.wav|All files|*.*</value>
+  </data>
+  <data name="ThemeFilter" xml:space="preserve">
+    <value>vmPing theme (*.xml)|*.xml|All files|*.*</value>
+  </data>
+  <data name="Probe_Summary" xml:space="preserve">
+    <value>Sent {0}, Received {1}, Lost {2} ({3}% loss)</value>
+  </data>
+  <data name="Probe_Times" xml:space="preserve">
+    <value>Minimum ({0}{3}), Maximum ({1}{3}), Average ({2:0.##}{3})</value>
+  </data>
+  <data name="Trace_Cancelled" xml:space="preserve">
+    <value>Trace cancelled</value>
+  </data>
+  <data name="Trace_Invalid" xml:space="preserve">
+    <value>Invalid hostname</value>
+  </data>
+  <data name="Trace_Complete" xml:space="preserve">
+    <value>Trace complete</value>
+  </data>
+  <data name="Email_Notice" xml:space="preserve">
+    <value>Notice: {0} {1} {2}</value>
+  </data>
+  <data name="Email_TestSubject" xml:space="preserve">
+    <value>[vmPing] Test email notification</value>
+  </data>
+  <data name="Email_TestBody" xml:space="preserve">
+    <value>This is a test email sent by vmPing on {0:F}</value>
+  </data>
 </root>

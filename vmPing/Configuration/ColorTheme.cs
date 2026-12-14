@@ -26,6 +26,7 @@ namespace vmPing.Configuration
                 {
                     _name = value;
                     PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(nameof(Name)));
+                    PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(nameof(DisplayName)));
                 }
             }
         }
@@ -41,7 +42,10 @@ namespace vmPing.Configuration
         public bool IsSystem { get; private set; }
 
         // Shown beside the name in the theme list.
-        public string Description => IsBuiltIn ? "Built-in" : (IsDark ? "Dark" : "Light");
+        public string Description => IsBuiltIn ? Properties.Strings.Ui_BuiltIn : (IsDark ? Properties.Strings.Ui_Dark : Properties.Strings.Ui_Light);
+
+        public string DisplayName => !IsBuiltIn ? Name : IsSystem ? Properties.Strings.Ui_UseWindowsSetting
+            : IsDark ? Properties.Strings.Ui_Dark : Properties.Strings.Ui_Light;
 
         public ColorTheme Clone()
         {

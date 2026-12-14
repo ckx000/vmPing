@@ -338,8 +338,9 @@
       <SubType>Code</SubType>
     </Compile>
     <EmbeddedResource Include="Properties\Strings.resx">
-      <Generator>PublicResXFileCodeGenerator</Generator>
-      <LastGenOutput>Strings.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\StringsChinese.resx">
       <SubType>Designer</SubType>
     </EmbeddedResource>
     <None Include="app.config" />

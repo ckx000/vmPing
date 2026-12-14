@@ -10,6 +10,7 @@ using vmPing.Configuration;
 using vmPing.Models;
 using vmPing.Services;
 using vmPing.Views;
+using vmPing.Properties;
 
 namespace vmPing.Probes
 {
@@ -184,7 +185,7 @@ namespace vmPing.Probes
             catch (Exception ex)
             {
                 ApplicationOptions.IsLogOutputEnabled = false;
-                ShowError($"Failed writing to log file. Logging has been disabled. Error: {ex.Message}");
+                ShowError(string.Format(Strings.Error_LogDisabled, ex.Message));
             }
         }
 
@@ -203,7 +204,7 @@ namespace vmPing.Probes
             catch (Exception ex)
             {
                 ApplicationOptions.IsLogStatusChangesEnabled = false;
-                ShowError($"Failed writing to log file. Logging has been disabled. Error: {ex.Message}");
+                ShowError(string.Format(Strings.Error_LogDisabled, ex.Message));
             }
         }
 
@@ -282,7 +283,7 @@ namespace vmPing.Probes
             }
             catch (Exception ex)
             {
-                ShowError($"Failed to play audio file. Audio alerts have been disabled. Error: {ex.Message}");
+                ShowError(string.Format(Strings.Error_AudioDisabled, ex.Message));
                 return false;
             }
         }
